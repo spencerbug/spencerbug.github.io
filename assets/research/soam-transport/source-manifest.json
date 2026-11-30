@@ -1,0 +1,46 @@
+{
+  "generating_source": {
+    "commit": "8d8156a59c6d18564f12573b9d241723a6c1d8b8",
+    "files": {
+      "pyproject.toml": "680595241f66bf9162eb0d65daef3cd0f9ab71a6e529b9246b40613c9eb149bc",
+      "scripts/transport_job.py": "36935832348bf34cc348811dfa414d86503f727394747ea70332c4aa95af1f32",
+      "soam/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "soam/transport_common.py": "40eba6113d82230f52933230a9b5d145e36171bb821f61e540291482152cc333",
+      "soam/transport_explicit.py": "d02521625d73a28d3df23618eb58ff7bd27b2c82a0677fbdd9aec64b08cd49e1",
+      "soam/transport_neural.py": "f947c8dcbbd03effdb081461094dd024226f614606ad35384d9fda84c6b782c3",
+      "soam/transport_run.py": "36a88e9d61d1ab3aae65e553c5bdbbf0d37702be4ea0e1e53b6011d63f01d2c3",
+      "soam/transport_score.py": "183bf961d242472976ad5f8c4facb44e819be4755f6c98f8a09484f1e442eb22",
+      "uv.lock": "ed4f2149ca93c83f55d0fc9fc9b9a1ec94afd5b6fcbd890203356a6a9d31f3a4"
+    },
+    "protocols": {
+      "docs/AMORTIZED_TRANSPORT_EXECUTION.md": "c4104b5bdd0c86dc6fc2d5653c01626048de9965a37f16df418029414b12302d",
+      "reports/amortized-transport-closeout/FINAL_A.md": "2325e235176d8016f26b3cb338cd0e714c7c6813a3c171a066481695e334bcfb",
+      "reports/amortized-transport-closeout/PROPOSAL_A.md": "0cd2b442fb4ae89e7b4f14c49a050c22972d533ce120b1339195f9bb37009a56",
+      "reports/continuous-action-transport/FINAL_B.md": "78bded212b62c6d02cf740095c4b37659c8734a8169f2632dfd80a056f646312",
+      "reports/continuous-action-transport/PROPOSAL_B.md": "256260b53b425dc1baa90fe025579b27dbce4252a194b8328b6552db3ee1fce2"
+    },
+    "python": "3.12.13 (main, May  4 2026, 21:02:19) [Clang 22.1.3 ]"
+  },
+  "local_evidence_sha256": {
+    "CLOSURE_LEDGER.json": "53af12b48bc96bfcb12a0df93896830d4d758292133f6530954fa959bf6a9e24",
+    "JUDGE_AUDIT.json": "6b352cb925d915f8217834affb08def2577fba57c68fdcdc15bde1856a9afe2c",
+    "JUDGMENT.md": "33367ec588f23599b9bc1d00ee1ee59e17a0b696504742e41b10a531e23d8795",
+    "NEXT_BRIEF.md": "6eebf47585e9bf48877f07ecc583f47e5626996fa3b28e59ae8a88720da046ff",
+    "RECONCILIATION.json": "f8071b7b0116f8d6926d70c457e19a534d090851b1b0999a7f5c4751f47bcd6c",
+    "RESULT_A.md": "f20caaab534b191f119a32569c06efa24a712a49ec3f667a67506751747691d0",
+    "RESULT_B.md": "54d7db3bd68ecc58c7eab86b6ea297d531bf5ffa484fbc9662b858dac745503d",
+    "SOURCE.json": "8056c32e09c2ffb45e816f8b1c2efef071430053014b1f0ca0865cba45930186",
+    "data/assessment/decision.json": "b1313154251055e1907065061d639ef32ccbe0d2d382c083d817bbb1ff9238ea",
+    "data/assessment/manifest.json": "a0bf1e267cb40ba9f831c1db4f3035ba4cc3a939f544ef8d4d37cac4258092bb",
+    "data/assessment/scores.json": "8be3c9c95c47664a79f926e1c5a9eceaf84cc74612c5f12d3ceda1eb88979695",
+    "data/development/nomination.json": "bdb1918b17e6490d89873bcd64a468f7d755f9a14639120f6d8b21bddaff120a",
+    "data/offline/offline_bills.json": "120e4e74814cfa73d326d57dcb4bce54374eaff886054cdc945e3b3d76b3f1fe"
+  },
+  "public_extract_sha256": {
+    "decision.json": "b1313154251055e1907065061d639ef32ccbe0d2d382c083d817bbb1ff9238ea",
+    "room-metrics.csv": "5f426633a2549517cf95dc5a57a97df81efa2dff8ba53e12031c41beea3eeb02",
+    "summary.json": "e836fa0685ffb7975235fa62f150cc3af2a561eabe46c1d1eacc6752cfe8e8a3"
+  },
+  "publication_scope": "Derived estimates and decision records; native forecast arrays, priors and full study source are not included.",
+  "study": "SOAM-151"
+}

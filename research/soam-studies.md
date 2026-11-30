@@ -8,6 +8,10 @@ description: "Studies A–F, with B2 between B and C: recurrent gates, sensory c
 <link rel="stylesheet" href="{{ '/assets/soam-e1-results.css' | relative_url }}">
 {% include soam-studies-nav.html %}
 
+## November 30 spatial-memory screen
+
+[Predicting Paths, Preserving Uncertainty]({{ '/blog/soam-spatial-memory-and-uncertainty/' | relative_url }}) and its [evidence report]({{ '/research/soam-spatial-memory-and-uncertainty/' | relative_url }}) compare cheap and joint geometric acquisition with structured and ordinary recurrent encoders. The nominated cheap model passes whole-path risk but precisely misses an ambiguity-event criterion against a more informed oracle. Neural forecast quality and global assay precision remain unresolved. No deployment or training-payback claim is certified; the next proposed step is a paper-only information and precision preflight. This is a separate task, not another execution of the repaired writer or the earlier E0 stationary-memory study.
+
 ## November 27 corrective writer
 
 [The visual writer article]({{ '/blog/soam-corrective-memory-writing/' | relative_url }}) and [companion report]({{ '/research/soam-corrective-memory-writing/' | relative_url }}) follow the local cue diagnostic into corrected writing and ordinary retrieval. Repaired weights raise resolving recall to 1,018/1,024 while accepting all ambiguous responses and getting half wrong. The unchanged representation is sufficient for this improvement; online acquisition, biological implementation and general capacity remain untested. Earlier study decisions below retain their historical scope.
