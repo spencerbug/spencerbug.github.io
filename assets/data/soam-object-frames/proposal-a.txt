@@ -1,0 +1,162 @@
+# A: acquired relational synapses with preserved alternatives
+
+**SOAM-159 · independent paper proposal · December 2, 2026.** Interaction can acquire persistent grouping and object-relative content under the finite law below. A concrete recurrent realization exists, but its exact graph equivalent removes a reason to prefer this realization. I recommend rejecting this particular bank as a practical recurrent-substrate candidate, retaining its conditional functional account. This is neither an empirical failure nor closure of the full owner goal.
+
+## 1. Question and finite public contract
+
+The question is whether interaction teaches **which features share a movable frame**, whose content then matters after activity reset. Accurate pose estimation within an assigned object is insufficient. The following deliberately simple mechanics permit that question; they do not establish learned physics, autonomous exploration, or general object discovery.
+
+**Population.** Let the sensor grid be $D=\{-8,\ldots,8\}^2$, initial support $D_0=\{-2,\ldots,2\}^2$, and feature alphabet $F=\{R,B,G,Y\}$. Choose $N$ uniformly from 1 through the capacity ceiling 6; choose an unordered $N$-subset of $D_0$ uniformly and independent feature values uniformly from $F$. Choose uniformly a set partition of these sites. Its blocks are the independently movable rigid bodies; their number is hidden. Invisible rigid connectors and ideal nondeforming attachment are supplied. Initially distinct sites may share features. The learner receives no partition, count of blocks, or persistent correspondence.
+
+**Sensation.** A calibrated fixed sensor reports the exact feature or empty symbol at each cell in a public mask $M\subseteq D$. Fixed one-hot feature/location/mask encoding is supplied. The initial mask is $D$: a complete site census, not a segmented object census. Subsequent masks are uniform over all subsets of $D$, independently of scene, partition, actions, and history. This expensive ideal sensor is charged. It avoids claiming that visual segmentation or incomplete initial feature discovery was learned.
+
+**Interaction.** The primitive takes a public target cell and either a translation $d\in\{(2,0),(-2,0),(0,2),(0,-2)\}$, or a quarter-turn in either direction about that cell. An ideal gripper attaches if that cell is occupied; an empty target fails without movement. All sites physically rigidly connected to the attachment undergo the commanded transform; other sites remain still. The move fails atomically if any resulting site leaves $D$ or two sites coincide. These are ideal rigid point sets: connector crossings exert no force, and only endpoint/site validity is tested, not swept-volume collisions. This supplied fixture law is not general solid-body physics. The sensor measures success/failure and executed gripper displacement/rotation, but not the affected membership. Failure leaves everything stationary. This is a supplied intervention primitive and collision law, not a controller addressing a hidden object. The actual policy chooses uniformly among currently sensed occupied-cell/motion pairs; with no visible occupied cell the action is a no-op. Only current geometry enters this policy.
+
+**Acquisition/return.** Acquisition comprises the initial census, one action, and one independently masked post-action scan. At the same scheduled time for every scene, clear all transient activities. A blind rearrangement then assigns every block a pose from $C_4\times D$, uniformly over the joint tuples placing all its sites inside $D$ without coincidence. For this probability law, a block's origin is its lexicographically first initial site and its axes are the initial sensor axes; this latent coordinate convention reveals no membership. Blocks keep their features and internal geometry. The learner knows this law but observes no rearrangement, object-specific boundary, or pose. An initial masked return scan precedes two return action/scan cycles under the same public policy and masks. Queries ask the joint sensory law at any two distinct nominated cells after zero, one, or two specified future primitive attempts, including their success flags. Query cells and commands are public; impossible attachments return failure. Prediction never supplies a grounded write.
+
+The finite support makes exact conditional predictions well defined; it does not promise feasible exhaustive inference. The single global return boundary reveals no membership. Rearrangement deliberately removes usefulness of the old scene pose: retained grouping/geometry must support reuse. An activity reset without rearrangement is a different service, for which discarding the old pose distribution would lose information.
+
+Rigidly coupled nominal “pieces” constitute one effective block under this law. Their semantic separation is unobservable. Likewise repeated features, symmetric arrangements, and permutations of indistinguishable bodies can remain equivalent. Fourfold rotations and local frame origins are coordinate gauges, not learned physical identities. The law supplies metric calibration, rigid-motion algebra and controlled manipulation; **membership, retained content and within-block relations are acquired**. The ceiling is never substituted for the true object count.
+
+## 2. Persistent mechanism and grounded acquisition
+
+Call the design a **relational-synapse bank**. It is a hybrid: sparse recurrent weights store content-bearing relations; explicit finite hypothesis bookkeeping preserves joint uncertainty. Its scope excludes any claim of autonomous neural structure discovery.
+
+At the census, allocate anonymous internal feature neurons $i=1,\ldots,N$, in lexicographic observed-coordinate order. This order only names stored records. Later observations never carry those indices. Write the content matrix
+
+$$
+C_{if}^{+}=C_{if}+\mathbf1[f=y_0(p_i)],\qquad C_{if}=0\text{ before allocation}.
+$$
+
+Enumerate every set partition $b$ of the newly observed sites; no partition is supplied as correct. Within each candidate block choose a deterministic spanning tree using internal index order. Store reciprocal, displacement-selective synapses
+
+$$
+W^b_{ij}(d)=\mathbf1[(i,j)\text{ is a tree edge of }b]\,
+\mathbf1[d=p_j-p_i],\quad W^b_{ji}(-d)=W^b_{ij}(d).
+$$
+
+They are newly written from the actual census. Initially every branch has gate mass $a_b=1$. Connectivity encodes proposed membership; edge displacement encodes the acquired geometry; $C$ contains actual sensory content. Neither object names nor template shapes were present before experience. The tree is an encoding choice, not an anatomical topology claim.
+
+For each branch, propagate the actual attempted action through the component containing its sensed target. Obtain predicted success $s_b$ and complete resulting field $v_b$. Compare only the actual sensor mask:
+
+$$
+L_b=\mathbf1[s_b=s_1]\prod_{x\in M_1}\mathbf1[v_b(x)=y_1(x)],
+\qquad a_b^+=a_bL_b,\qquad \pi_b=a_b^+/\sum_c a_c^+ .
+$$
+
+The comparison is over complete fields, not a supplied correspondence or independently matched feature pairs. Repeated colors therefore do not force a match. The update uses observed effects of the target attachment, including legitimate failure evidence. Impossible branches are disabled; their synapses can be reclaimed. Surviving alternative graphs remain separate. An observed motion thus changes enduring effective connectivity and subsequent recall, rather than merely assigning a temporary slot.
+
+The census itself gives relative scene coordinates, but gives no common-object chart. Before the intervention, all partitions remain possible. Branch-specific edges are hypotheses until grounded evidence changes their gates. This intentionally transparent acquisition operator is conventional constraint learning; it is not biologically local learning, a newly discovered metric, or proof that recurrence learned the grouping algorithm.
+
+**Retention contract.** Persist $C$, all surviving $W^b$, gates, root/index metadata and the consumed-event counter. Discard initial absolute positions, post-action poses, and raw scans after the scheduled rearrangement. No replay archive remains. These persistent variables are an exact sufficient statistic for this declared return service: each branch reconstructs every block's features and relative coordinates from its tree, and its mass is the conditional partition probability. The new pose law depends only on those shapes. This sufficiency fails if future behavior also depends on an omitted material property, old pose, or action history.
+
+## 3. Transient recurrence, transport and joint cold readout
+
+Let $r\in C_4$, $x\in D$. For one complete branch/pose alternative, binary activity $u_{i,r,x}$ means feature neuron $i$ occupies $x$ with its component orientation $r$. Clear $u$ before each reconstruction; seed one root per component from the candidate pose tuple. The acquired relation weights drive synchronous threshold recurrence:
+
+$$
+u^{k+1}_{j,r,x}=\mathbf1\!\left[
+u^k_{j,r,x}+\sum_{i,d}W^b_{ij}(d)u^k_{i,r,x-rd}>0\right].
+$$
+
+All indexing outside $D$ returns zero; invalid complete placements are excluded. Because the edge displacements came from a consistent census, a valid seed reconstructs exactly its connected object's sites. Activation traverses the stored tree in at most $N-1$ rounds. A learned edge has an operational consequence: removing it prevents that branch's root cue from recovering the disconnected feature. Content readout is $v(x)=f$ where the active neuron has $C_{if}=1$; empty cells are explicit outputs.
+
+Cold initialization enumerates jointly valid pose tuples $g$ for every surviving $b$. If their number is $Z_b$, set
+
+$$
+\beta_0(b,g)=\pi_b/Z_b.
+$$
+
+A grounded scan multiplies each mass by its complete-field consistency indicator, followed by normalization. Symmetries may give several latent descriptions of one field; their masses are summed, not collapsed into an invented unique identity. A return contact can anchor several possible neurons, shapes and orientations. There is no persistent feature-ID input and no winner-take-all slot choice.
+
+For an executed primitive, transport all activities in the target's candidate component by $x'=Q(x-x_*)+x_*+d$, $r'=Qr$; other components remain unchanged. Apply the declared failure rule. Thus the discrete transition $T_a$ is implemented by supplied index permutations using the **learned connectivity** to determine its scope. Probability mass transports as
+
+$$
+\beta^-(h')=\sum_{h:T_a(h)=h'}\beta(h),\qquad
+\beta^+(h')\propto L_y(h')\sum_{h:T_a(h)=h'}\beta(h)\mathbf1[s_a(h)=s_{\rm obs}],
+$$
+
+where $h=(b,g)$, $L_y$ is masked-field consistency and $s_a(h)$ is the emitted success flag. Conditioning on the flag occurs before merging predecessor alternatives. Fixed branch geometry is unchanged. Sequential return evidence is counted once; retaining old likelihoods and multiplying them again at every settling round is forbidden. The event counter guards persistent writes. Here exact consistency is also idempotent.
+
+For a multi-contact forecast use **one shared $h$** through the entire imagined action sequence:
+
+$$
+P(Y_q=z\mid e)=\sum_h\beta(h\mid e)\mathbf1[\mathcal R_q(T_{a_H}\cdots T_{a_1}h)=z].
+$$
+
+Here the composed rollout retains its emitted status trace for $\mathcal R_q$; it is not recoverable from final pose alone. This is a full joint readout, including status outcomes. Independent marginal completion is not allowed. Imagined copies have no write access. Return scans need not update persistent memory for this bounded service; extending lifelong acquisition requires a new retention contract.
+
+This gives actual acquired weights, recurrent activity and cold predictions, rather than only a Bayesian target. Nevertheless, exact mass bookkeeping and branch generation remain explicit algorithms. Calling the construction neural does not make its external hypothesis management free or attribute the grouping computation uniquely to recurrence.
+
+## 4. Hand-checked learning and ambiguity
+
+Consider the positive-probability initial census
+
+$$
+R:(0,0),\quad B:(1,0),\quad G:(0,1).
+$$
+
+Attach at the currently sensed red cell and attempt translation $(2,0)$; it succeeds. A full post-action mask, permitted by the same mask law, gives either:
+
+| History | Actual later census | Only compatible partition |
+|---|---|---|
+| $H_A$ | $R:(2,0),B:(3,0),G:(0,1)$ | $\{R,B\}\mid\{G\}$ |
+| $H_B$ | $R:(2,0),B:(1,0),G:(2,1)$ | $\{R,G\}\mid\{B\}$ |
+
+The colors happen to be unique in this witness, so correspondence follows from public measurements; uniqueness is not assumed throughout the population. Under $H_A$, the persistent red–blue edge has displacement $(1,0)$. Under $H_B$, the red–green edge has displacement $(0,1)$. Every other partition predicts at least one wrong moved/stationary color and receives zero gate. These are hand calculations; no numerical execution was used.
+
+Clear activity and perform the blind rearrangement. Both histories permit the identical return scan: mask only $(0,0),(1,0)$, observing red and blue respectively; green is unobserved. Execute the identical attempted red-cell translation $(0,-2)$, with identical measured success. Query blue-presence jointly at $(1,0),(1,-2)$:
+
+$$
+P_{H_A}(Y=(0,1)\mid e)=1,\qquad
+P_{H_B}(Y=(1,0)\mid e)=1.
+$$
+
+In $H_A$, blue belongs to the red component and moves; in $H_B$, it stays. Unknown green poses are marginalized and successful-execution conditioning removes any colliding case. Green cannot create a blue reading. The new scan reveals neither old grouping nor old internal relations. Clearing all activity without changing persistent memory therefore preserves a measurable acquisition effect. The service also supports all other declared cells/actions, not just this binary diagnostic.
+
+**Ambiguous case, same law.** Keep the initial census and red translation, but observe only cell $(2,0)$ afterward. It contains red under every partition of the three sites; all actions succeed for these positions. In particular, both partitions above retain positive mass. The same partial return evidence also admits both, so both joint forecasts retain positive mass. Averaging two independent blue-presence marginals would additionally place mass on “blue in both cells” or “blue in neither,” impossible for those two alternatives. Other surviving partitions must also be retained according to their actual conditional weights, not discarded to manufacture a two-mode posterior.
+
+A symmetric repeated-color body can remain indistinguishable under all allowed actions. A pair never independently moved may remain underdetermined. These are information limits, not failed memory or evidence for inventing new labels. Outside the supplied independent-body mechanics, co-motion could result from friction, coordinated actuation or temporary coupling; this proposal does not infer enduring physical identity from co-motion alone in those worlds.
+
+## 5. Stability, capacity and serious alternatives
+
+Boolean reconstruction is monotone, bounded and terminates on a finite graph. This is a reachability result, **not corrective attraction**: one erroneous seed can permanently activate a displaced copy. Exact sensing prevents that error only within the declared law. Hard elimination has zero tolerance to model misspecification; one false measurement can kill the true branch, and no later recurrence resurrects it. Noise tolerance would require a specified replacement likelihood and retention analysis, not an informal softening.
+
+With $B$ surviving partitions, $V=|D|$, and $N\le6$, valid pose alternatives are bounded by $A=\sum_b Z_b\le B(4V)^N$; initial $B_0$ is the Bell number of $N$. Enumeration also visits rejected tuples: call its total $J\le B(4V)^N$. Ambiguous grouping therefore has combinatorial cost. A top-$K$ approximation is not exact: a dropped low-mass partition can become the only compatible explanation after return. No fixed smaller cap guarantees the service. Averaging edge weights can create spurious components absent from every surviving partition.
+
+**Explicit probabilistic rigid-motion control.** Store the same acquired colors, displacement trees and partition masses; traverse each tree once to recover coordinates, then directly transform coordinates and filter joint alternatives. It learns from exactly the same intervention and produces exactly the same joint law. All candidate distributions, collision tests, gauge multiplicities and costs remain visible. The recurrent threshold graph is a representation/execution of this conventional memory, not evidence of an efficiency advantage. Direct traversal needs no settling rounds or coordinate-population expansion.
+
+**Ordinary learned recurrent control.** Give a GRU a persistent episodic vector $m$, updated only on real observations/actions, $m^+=\mathrm{GRU}_{\psi}(m,E(y,M,a,s))$. $E$ uses the same fixed sensory inputs and permitted geometry. Clear a separate transient query state $h$; initialize it from $m$, recurrently process return observations and future action tokens, and decode contacts autoregressively so a joint law is representable. Count $m$ as stored memory, not resettable activity. Slow parameters may be trained with next-observation log loss on independent scenes without object labels. This is a serious compressed alternative; neither its fitting success nor exact uncertainty retention is assumed. A GRU forced to lose all acquired state at reset would be an unfair control.
+
+## 6. Full lifecycle accounting and source comparison
+
+Let $E_b\le N-1$ be undirected stored edges, $w$ the declared integer word width, $H\le2$ forecast horizon, and $P,d_m,d_h$ the control's slow-parameter and state sizes.
+
+| Item | Required symbolic charge |
+|---|---|
+| Perception and mechanics | Complete initial $V$-cell scan; every later mask/read; one acquisition manipulation, rearrangement and return attempts; fixed encoding, calibration, grid bounds and ideal-grip/rigidity scaffold. No learned visual front end is hidden. |
+| Acquisition | Partition enumeration and graph construction $O(B_0N^2)$ conservative work; action/field checks $O(B_0(N+V))$; initial coordinate/content workspace $O(N)$, masks $O(V)$, branch indices and event provenance. No offline fit or replay for the focal mechanism. |
+| Persistent memory | Shared $C$: $O(N\lvert F\rvert)$ bits; sparse synapse indices/displacements $O(\sum_b E_b(\log N+\log V))$ bits; roots/indices up to $O(BN\log N)$, gates/normalizers up to $O(Bw)$, plus event metadata. Dense displacement kernels cost more. |
+| Recurrent realization | Streaming one alternative uses $4NV$ binary activity cells and retains $A$ joint masses/indices, costing $O(A(w+N\log V))$ bits. Expanded branch wiring costs $O(4V\sum_b E_b)$; structured kernels instead charge shared shift/index machinery. Simultaneous pose copies additionally require their activities and replicated physical wiring, rather than these streaming costs. |
+| Cold preparation/query | Enumerating all candidate tuples and computing $Z_b$ costs $O(J(N+V))$ conservative validation work, including rejections. Reconstruction costs $O(N\,4V E_b)$ per valid alternative with dense activity scans; forecasts add $O(H(N+V))$ per alternative plus joint-output accumulation. Masks, status traces, prediction copies and retained caches count. |
+| Mass precision | Exact finite integers/rationals, not real-valued free probabilities. Let $Z_{\max}=(4V)^N$; a common denominator can use $\prod_b Z_b\le Z_{\max}^{B}$. Width $w> B\log_2Z_{\max}+\log_2B+2$ suffices for this deterministic finite service's unnormalized mass totals. Charge arithmetic bit cost, normalization and output precision. |
+| Ordinary recurrent control | $P$ slow parameters, $d_m$ persistent words, $d_h$ per activity copy, decoder, optimizer and training activations; $O(P)$ dense recurrent work per step as a coarse bound, plus autoregressive output work. Training exposures, tuning, updates and replay are additional, presently unspecified costs. |
+
+No runtime, maximum useful capacity, sample size, risk interval or feasible resource allocation has been measured. The exact explicit control can share identical branch objects and use structural/gauge compression; it must not be implemented wastefully to manufacture a neural gain.
+
+Two targeted primary works were checked, beyond the indexed project evidence:
+
+* [RISeg, arXiv:2403.01731v1, §§III–V, Algorithms 1–3](https://arxiv.org/html/2403.01731v1): robot interventions and common spatial twists motivate grouping. Its actual pipeline consumes static segmentation, uses MSMFormer-driven action selection and RAFT tracking, and propagates/corrects masks. Those are consequential scaffolds, not this proposal's unsupplied grouping. Its condition that motions differ limits identification; persistent cold joint object-memory inference is not established by those methods.
+* [Invariant Slot Attention, ICML 2023/PMLR 202, §4 and Appendix Algorithm 1, pp. 4–5 and 14](https://proceedings.mlr.press/v202/biza23a/biza23a.pdf): pose-relative keys/values, attention-weighted pose statistics, GRU slot iterations and a spatial decoder provide a concrete equivariant object-discovery precedent. The checked algorithm supports per-image latent organization; it does not supply this acquisition/reset/joint-retention contract. Its supplied symmetry must not be credited as acquired geometry.
+
+HTML and the PMLR PDF text were accessible; no source implementation was audited. Neither work's reported accuracy or runtime is transferred. Indexed SOAM evidence supplies the closed-workload boundaries and the warning that normalization dynamics or fresh pose recovery cannot substitute for acquired content.
+
+## 7. Adversarial disposition and architectural recommendation
+
+The strongest simpler explanation is exact: acquired probabilistic graph memory performs the entire service. The strongest false-success route is giving either tracking correspondences or the correct connected component to the action/inference code; that would supply the organizational answer. Another is keeping only a winning graph and evaluating single-contact marginals. The explicit action law, field-based matching, counterfactual post-reset witness and shared-alternative joint readout expose those routes.
+
+**Reject this particular relational-synapse bank as a preferred practical recurrent architecture.** Its precise boundary is not failed acquisition: it acquires and retains group-dependent spatial predictions under the stated law. The boundary is that exact uncertainty requires an explicitly managed combinatorial graph bank, and its recurrent readout is replaceable by ordinary graph traversal without losing any capability. No distinct advantage hypothesis justifies a numerical allocation for this realization. Retain the construction as a functional reference, rather than selecting another experiment here.
+
+The full goal remains open for acquisition without an initial complete site census, scalable uncertainty-preserving neural persistence, correction under sensing/model errors, lifelong object changes, independent-column coordination, learned transformation relations, purposeful exploration and practical robotic advantage. This paper neither reopens SOAM-141/144/153/156/158 nor establishes biological validation. It clarifies a conditional acquired-organization mechanism and the exact control that prevents a neural attribution; authoring time and compute telemetry were not measured.
+
+**Custody and independence.** All 12 files in [SOURCE.json](SOURCE.json) matched their indexed SHA-256 and their versions at `d283941` before analysis; the index SHA-256 was `425c8069fd007fa3b79b216ccc9524ae78b332ba185001c9cdbb6451481e1884`. Common inputs were that index, the ticket and coordinator's initial factual task/reading pointers. I read no peer proposal or coordinator synthesis, communicated with no peer, and made no reciprocal revision. I authored only this repository file. No Qwen, scientific imports/code, generated numerical examples/data, simulation, fitting, forecasts/scoring execution, profiling, pytest or commit occurred. All examples and derivations were checked by hand; source reading and standard-library hash/word-count custody checks are documentary.

@@ -1,0 +1,10 @@
+.rf-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; margin:1.6rem 0; }
+.rf-figure { margin:1.5rem 0; }
+.rf-grid .rf-figure { margin:0; }
+.rf-figure img { display:block; width:100%; height:auto; border-radius:12px; border:1px solid #a9b9c6; box-sizing:border-box; background:#f8fafc; }
+.rf-figure figcaption { font-size:.92rem; line-height:1.55; margin-top:.7rem; }
+.rf-square { max-width:600px; margin-left:auto; margin-right:auto; }
+.rf-scroll { overflow-x:auto; margin:1.4rem 0; }
+.rf-scroll table { min-width:560px; margin-bottom:0; }
+.rf-provenance { overflow-wrap:anywhere; }
+@media(max-width:600px) { .rf-grid { grid-template-columns:1fr; gap:1.8rem; } }

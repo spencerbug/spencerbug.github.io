@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+<title id="title">Two coherent square explanations</title>
+<desc id="desc">Horizontal and vertical unit pairs have equal probability. After a leftward lower-left move, the lower-right and upper-left contacts have stay outcomes no yes or yes no.</desc>
+<rect width="600" height="360" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif">
+<text x="150" y="38" text-anchor="middle" font-size="24" fill="#18334b">Horizontal pairs</text>
+<text x="450" y="38" text-anchor="middle" font-size="24" fill="#18334b">Vertical pairs</text>
+<text x="150" y="70" text-anchor="middle" font-size="22" fill="#18334b">Probability ½</text>
+<text x="450" y="70" text-anchor="middle" font-size="22" fill="#18334b">Probability ½</text>
+<path d="M115 110 L175 110" stroke="#bd5311" stroke-width="4" stroke-dasharray="7 5" fill="none"/>
+<path d="M115 170 L175 170" stroke="#bd5311" stroke-width="4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="115" cy="110" r="9" fill="#123f65"/>
+<circle cx="175" cy="110" r="9" fill="#123f65"/>
+<circle cx="115" cy="170" r="9" fill="#123f65" stroke="#bd5311" stroke-width="4"/>
+<circle cx="175" cy="170" r="9" fill="#123f65"/>
+<path d="M100 170 H65 M73 164 L64 170 L73 176" fill="none" stroke="#bd5311" stroke-width="3"/>
+<path d="M415 110 L415 170" stroke="#bd5311" stroke-width="4" stroke-dasharray="7 5" fill="none"/>
+<path d="M475 110 L475 170" stroke="#bd5311" stroke-width="4" stroke-dasharray="7 5" fill="none"/>
+<circle cx="415" cy="110" r="9" fill="#123f65"/>
+<circle cx="475" cy="110" r="9" fill="#123f65"/>
+<circle cx="415" cy="170" r="9" fill="#123f65" stroke="#bd5311" stroke-width="4"/>
+<circle cx="475" cy="170" r="9" fill="#123f65"/>
+<path d="M400 170 H365 M373 164 L364 170 L373 176" fill="none" stroke="#bd5311" stroke-width="3"/>
+<text x="300" y="225" text-anchor="middle" font-size="23" fill="#18334b">After the same leftward move</text>
+<text x="150" y="266" text-anchor="middle" font-size="21" fill="#18334b">Lower-right stays: no</text>
+<text x="150" y="300" text-anchor="middle" font-size="21" fill="#18334b">Upper-left stays: yes</text>
+<text x="450" y="266" text-anchor="middle" font-size="21" fill="#18334b">Lower-right stays: yes</text>
+<text x="450" y="300" text-anchor="middle" font-size="21" fill="#18334b">Upper-left stays: no</text>
+<text x="300" y="340" text-anchor="middle" font-size="22" fill="#18334b">Exactly one stays at its old location</text>
+</g></svg>

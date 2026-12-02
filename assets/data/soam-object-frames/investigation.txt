@@ -1,0 +1,730 @@
+# Recurrent reference-frame memory: investigation and design constraints
+
+**Final conditional account, December 2, 2026.** The requested investigation is
+complete as a literature-grounded, mathematical and empirical account. Recurrent
+systems can implement acquired relational memory, action transport, correction
+and coherent hypothesis inference under explicit conditions. The evidence does
+not establish a generally efficient learned recurrent replacement for competent
+explicit memory. **Use explicit/hybrid joint evidence-bearing memory as the
+current practical design reference.** Preserve neural alternatives where their
+measured accuracy, latency or learned structure warrants them; require a concrete
+retention contract and total-resource benefit before replacing that reference.
+
+This conclusion answers the [full adopted goal](../docs/requests/reference_frame_goal_2026_12_02.md).
+It does not assert that SOAM's broader robotics ambition, biological validation or
+an integrated five-operation robot has been achieved. The [whole-goal audit](REFERENCE_FRAME_PROGRAM_AUDIT.md),
+[storage audit](SPATIAL_STORAGE_SUFFICIENCY.md) and
+[final acquired-organization judgment](object-frame-acquisition/JUDGMENT.md)
+constrain this synthesis. The latter's [completion brief](object-frame-acquisition/NEXT_BRIEF.md)
+selects this consolidated account and no experiment. Historical workload stops
+and allocations remain closed.
+
+## What the mechanisms can support
+
+**1. Acquired feature–location, object and pose memory with ambiguity.**
+[SOAM-159](INTERACTION_GROUNDED_OBJECT_FRAMES.md) supplies two checked finite
+constructions. A writes observed content and relative displacements into relational
+synapses and retains evidence-supported alternative groupings. B writes posterior
+masses over intrinsic inventories in a supplied exhaustive probability circuit:
+
+\[
+r_{t+1}=\mathcal N[D_{y_{t+1}}T_{a_t,z_t}r_t],\qquad
+w_m\leftarrow\sum_c r_{t+1}(m,c).
+\]
+
+Unknown membership and component count are inferred from public interactions;
+neither is passed as a label. Different earlier manipulation histories produce
+different cold joint predictions on identical later contacts. A square arrangement
+of identical learned dimers retains two coherent bindings, rather than independently
+completing each queried feature. Both systems use exact measured geometry, finite
+rigidity/action laws and an independently rearranged return. A supplies a complete
+initial site census; B installs the full possible-template dictionary. Their
+persistent statistic is sufficient for that return law, not arbitrary forgetting
+of pose in an unchanged scene. These are constructive conditional answers about
+internal recurrent realization, with substantial supplied structure and explicit
+alternative management. Exact probabilistic graph memory reproduces them; neither
+is selected as a practical neural implementation. No general object discovery,
+noise robustness, lifelong learning or compression claim follows.
+
+**2. Executed-action transport and unfamiliar paths.** A geometric code can
+transport by supplied algebra: for a Fourier coordinate, motion multiplies
+\(z_k\) by \(e^{ik\cdot\Delta x}\). This is exact phase transport, not learning.
+[SOAM-149](continuous-action-transport/JUDGMENT.md) goes further conditionally:
+local sensor readings identify motion gains and field coefficients under declared
+rig, excitation and polynomial assumptions. Its quadratic state comprises local
+value, body-frame gradient and Hessian; translating updates these polynomial
+statistics and turning rotates/conjugates them. This recurrence equals direct
+field evaluation along the whole path. Swapped action prefixes can produce
+different later observations despite identical suffix commands. Acquired gains
+and field parameters persist; pose and prediction activity evolve without writes.
+A direct renderer is the exact control. The later [continuous-room screen](TRANSPORT_SCREEN.md)
+did not certify deployment or training payback. Sensor calibration, the field
+family and the acquisition policy remain supplied; learned arbitrary geometry or
+navigation policy is not demonstrated.
+
+**3. Loop recognition, drift correction and persistent reconciliation.**
+Recognition must use grounded sensory evidence and retain unresolved aliases;
+phase resetting alone changes live localization. [SOAM-141](persistent-loop-repair-review/JUDGMENT.md)
+constructs durable correction of old interior relations. Under a constant
+velocity-bias model, measured prefixes \(P_i\), elapsed times \(t_i\), start \(S\)
+and an evidence-supported endpoint \(C\) give
+
+\[
+p_i=S+P_i+\frac{t_i}{t_n}(C-S-P_n).
+\]
+
+Anchored quadratic recurrent relaxation reaches this correction; a committed
+edge update or retained correction factor changes cold physical forecasts. Under
+bounded per-leg errors, joint closure constraints instead preserve a set of
+possible maps. Individually feasible marginal midpoints need not form a feasible
+whole map. The supplied sensing, association conditions, error laws and retained
+path records matter: a lazy explicit update gives the same correction cheaply.
+General learned loop recognition remains unverified. [SOAM-158](SPATIAL_STORAGE_SUFFICIENCY.md)
+finds that fixed published Vector-HaSH does not settle the uncertain acquisition/
+retention contract needed for this stronger service. That source gap proves
+neither sufficiency nor necessary information loss. A missing repair routine
+cannot justify a universal neural-memory rejection.
+
+**4. Independent-column alignment and evidence-correct consensus.**
+[SOAM-139](reference-frame-observability-review/JUDGMENT.md) and
+[SOAM-155/156](JOINT_ALIGNMENT_PROTOCOL_DECISION.md) establish conditional
+identification/fusion and its information limits. Shared body motion can make
+wrong object/frame pairings agree perfectly; fresh discriminative evidence is
+needed. Uncertain maps, correspondence, calibration and relative pose must remain
+jointly bound. For unique grounded events, the correct reference is the sequential
+joint likelihood
+
+\[
+L_h=\log p_0(h)+\sum_e\log p(y_e\mid h,D_{<e}).
+\]
+
+Distinct event IDs do not imply independent sensor noise; common causes remain
+in the conditioning model. Repeated packets add no factor. For fixed finite
+logits and positive activities, a concrete [recurrent normalization](reference-frame-routing/RESEARCH_A.md)
+is
+
+\[
+\tau\dot q_h=q_h\left[(L_h-\log q_h)-\sum_kq_k(L_k-\log q_k)\right].
+\]
+
+Its entropy-minus-logit energy decreases by a nonnegative variance and converges
+to the normalized joint weights under the stated interior-simplex conditions.
+Direct normalization computes the same answer. This supplies a conditional
+uncertainty-preserving recurrent mechanism; it does not learn the compatibility
+operator for free or establish a communication advantage. The balanced alignment
+case admits exact sign marginalization and a conditional analytic angular mixture,
+so the proposed allocation was closed. No independently learned recurrent-column
+robot or calibrated unrestricted message-passing system is claimed.
+
+**5. Reference-frame transformations and acquired relationships.**
+Use \(T_{AB}\) to map coordinates from B to A and compose
+\(T_{AC}=T_{AB}T_{BC}\); action increments must follow the declared left/right
+convention. A bounded polynomial basis satisfies \(u(Tx)=P(T)u(x)\), enabling
+exact re-expression of retained grounded moments under a common rigid block
+transform. [SOAM-138](reference-frame-review/JUDGMENT.md) checks that construction
+and shows that finite gradient-settling trajectories can still depend on the
+chosen origin. Conditional calibration and uncertain planar alignment acquire
+unknown relationships from observations under supplied transform/sensor families;
+they do not supply every relation a priori. The [alignment result](JOINT_ALIGNMENT_PROTOCOL_DECISION.md)
+retains learned calibration uncertainty in the joint forecast. Absolute gauges
+and symmetries need not be identifiable to support useful predictions. A finite
+nonzero Fourier basis cannot close under every 3-D rotation; phase shifts alone
+are insufficient. General learned transformation families remain unsupported,
+while the conditional transform mechanisms and their limits are explicit.
+
+## What the experiments actually established
+
+| Evidence | Supported conclusion | Limit relevant to architecture |
+| --- | --- | --- |
+| [B2](STUDY_B2_DECISION.md) | Conventional ADAPT1 improves balanced-corruption performance by 52.69%, adjusted interval [50.11%,55.06%], with frozen guards | Coherent corruption remains difficult; it does not win measured Torch inference latency. This is a conventional success, not a neural one. |
+| [C](STUDY_C_DECISION.md) | TWO16 improves Brier over PC16 and PC32 beyond the .01 margin; approximately 3.5-fold serial p95 latency benefit over the tested conventional mixture is descriptive | Accuracy gain over ADAPT1-M is .00029 [−.00032,.00083], below the practical margin. State factorization, semantics, decoder and optimization are bundled; coherent-cause ambiguity remains overconfident. |
+| [D](STUDY_D_DECISION.md) | All writers acquire isolated information after reset; KV passes the tested eight-object retention conjunction | FAST/REG interfere. KV uses 7,448 numerical bytes versus 4,120 for the others. The tested FAST practical benefit is negative, not a universal capacity bound. |
+| [WR2](WRITER_RETRIEVAL.md) | Corrected writing raises resolving recall from 578 to 1,018 of 1,024 development decisions | It accepts all genuinely ambiguous cases and is wrong on 512. Correlated decisions are not independent replication. |
+| [Spatial writing](SPATIAL_WRITE_SCREEN.md) | None of three learned arms meets the descriptive conjunction; abstention, interference and uncertainty failures are preserved | The exact-delta archive is incomplete, preventing full protocol certification. These data do not establish a population capacity limit. |
+| [Continuous transport](TRANSPORT_SCREEN.md) | The fixed 32-assessment-room screen is inconclusive for joint deployment; E0 precisely fails its event standard, slack −.01646, 95% CI [−.02856,−.00436] | Other requirements remain unresolved; neural optimization, criterion attainability and joint precision are distinct issues. No payback horizon was certified. |
+
+The requested paper information/precision milestone was completed through
+[SOAM-152](TRANSPORT_INFORMATION_PREFLIGHT.md) and the single
+[SOAM-153 evaluation revision](PUBLIC_TRANSPORT_EVALUATION_REVISION.md), which
+closed that workload for architecture selection. A strong public-information cue
+was retained; no optimizer failure or wide interval was promoted into impossibility
+or equivalence. These closures remain final for their workloads.
+
+## Stability, capacity, resources and neuroscience
+
+The investigation supplies conditional analyses, not one universal stability
+claim. Anchored quadratic relaxation is stable but can have a slow long-chain
+mode; the finite probability circuit preserves its simplex but conditioning can
+amplify errors; monotone tree propagation does not correct wrong seeds. The
+[fixed-reader locality analysis](write-locality/JUDGMENT.md) requires full row
+rank for its specified uniform local writes and exposes ill-conditioning costs.
+That theorem does not bound all nonlinear neural memories. SOAM-159 makes
+combinatorial partition/dictionary growth and finite-word mass bookkeeping explicit.
+Optimization-limited fits remain distinct from storage capacity.
+
+Every practical comparison must count persistent parameters/content, supplied
+scaffolds, all live hypotheses/copies, readouts, indices, provenance, replay,
+preparation, training exposure and optimization, update work, query work,
+communication and numerical precision. Stored-code count and active-neuron count
+alone are insufficient. Shared weights or cloned states do not establish shared
+neurons. Empirical reports retain their seeds, source/configuration provenance,
+failed runs and applicable independent-unit uncertainty; old verification is not
+represented as a new run. The spatial archive deviation remains disclosed.
+
+The [primary neuroscience review](reference-frame-investigation/NEUROSCIENCE_EVIDENCE.md)
+separates measured population geometry and perturbation evidence from computational
+models and TBT proposals. TEM, Vector-HaSH and slot-centric models are serious
+mechanistic precedents with particular supplied structure and lifecycle limits.
+Functional compatibility means object-relative content, action-sensitive access,
+uncertainty and appropriate inter-frame communication; it does not validate the
+proposed cortical anatomy or require a literal grid-cell implementation. Biological
+fidelity and evolutionary search were supporting possibilities, not independent
+completion objectives.
+
+## Architectural decision and completion audit
+
+Keep explicit/hybrid joint evidence-bearing memory as the current design reference,
+with learned recurrent components where their scoped evidence justifies them.
+The present record supplies no matched total-resource case for replacing that
+reference with the tested spatial-memory candidates. This is a practical reference
+choice, not a measured universal ranking or proof that recurrence cannot help.
+
+A future architectural change would require an inspectable retained state and
+write rule, public-information-matched cold joint predictions, persistence and
+interference guards, competent explicit/probabilistic/ordinary recurrent controls,
+and a credible capability or total-resource benefit including acquisition and
+preparation. An empirical claim would additionally require a fresh finite
+allocation and independent acquired environments/training roots with adequate
+joint precision. No future study, implementation, automatic search or allocation
+is selected by this conclusion.
+
+| Adopted requirement | Completion evidence for the requested account | Capability limitation preserved |
+| --- | --- | --- |
+| Mathematically explicit mechanisms for all five operations | Five sections above link checked equations, acquisition/state contracts and adversarial judgments; SOAM-159 adds the missing concrete acquired-grouping witness | Separate conditional constructions are not a demonstrated integrated robot. |
+| Whether/how/under what conditions recurrent internal memory works | Explicit persistent synapses, recurrent inference/transport and cold witnesses; source-domain, identifiability, gauge and retention boundaries stated | General efficient learned recurrent organization and uncertain lifelong repair are unproved. |
+| Benefits beyond strong alternatives, with attribution | Empirical table, exact controls, rank/conditioning/complexity analyses and matched-information counterexamples | No uniquely recurrent spatial-memory advantage is established; B2/C positives remain scoped and intact. |
+| Primary literature, mathematics, counterexamples, stability/capacity and reproducible experiments | Linked primary-source review, locked paired derivations/fresh judgments and preserved experimental archives/reviews | Reviewer agreement is not empirical replication; execution deviations and unmeasured costs remain visible. |
+| Learned versus supplied, persistent versus transient, complete accounting and TBT distinction | Mechanism/lifecycle sections and resource/neuroscience boundaries above, backed by owning protocols and reports | Supplied perception, geometry, policies and physics are not credited as learned organization or biology. |
+| Attainability/precision milestone and one architectural recommendation | 152/153 completed the requested milestone; 159’s fresh judge selects this final synthesis and the explicit/hybrid reference | No numerical execution is authorized and no closed workload is reopened. |
+
+The completion claim concerns the requested defensible conditional investigation.
+Unproved generalizations are conclusions of that account, not silently added
+requirements to keep studying until recurrence wins. Conversely, no unresolved
+capability is relabeled as achieved. Documentary verification is complete and
+this account is ready for delivery: twelve frozen inputs, the lock chain, four
+locked outputs and 102 local links across five reviewed documents checked;
+the ticket validator passed all 160 tickets and two templates, and
+`git diff --check` passed. These checks verify documentary integrity, not new
+scientific results. The completion record is in SOAM-159; no further required
+scientific work is selected. Earlier dated statements that the goal was still
+open below retain their historical status.
+
+## Historical investigation entries
+
+**November 30 transport protocol closeout complete:**
+[SOAM-150](../tickets/SOAM-150-amortized-transport-closeout.md), P1/done/proceed, xhigh,
+accepts A's common-risk decision after independent paired review and fresh judgment.
+The next step is a [fresh resource decision](amortized-transport-closeout/NEXT_BRIEF.md)
+for one bounded continuous-room screen, with no new numerical work yet authorized.
+[Synthesis](AMORTIZED_TRANSPORT_CLOSEOUT.md). This clarifies how an encoder could earn
+its deployment cost; performance, precision, broader learned geometry, persistent
+loop repair, independent-column coordination and frame transforms remain open.
+
+**November 30 continuous action-transport decision complete:**
+[SOAM-149](../tickets/SOAM-149-continuous-action-transport.md), P1/done/revise, xhigh,
+establishes conditional motion-gain acquisition from local sensors and a
+path-order effect through identical later commands. The rig, motion and polynomial
+field classes are supplied. [Synthesis](CONTINUOUS_ACTION_TRANSPORT.md).
+The [fresh judge](continuous-action-transport/JUDGMENT.md) identifies two false-success
+paths in the proposed deployment decision and recommends one documentary common-
+protocol closeout on B's amortized acquisition question. [Brief](continuous-action-transport/NEXT_BRIEF.md).
+No empirical run or successor ticket is activated; the full goal remains active.
+
+**November 30 learned transfer-relationship decision complete:**
+[SOAM-148](../tickets/SOAM-148-learned-transfer-relation.md), P1/done/stop, xhigh,
+retains analytical acquisition of a correspondence between action outcomes under
+a supplied relation class. Different prior pairings change cold forecasts on the
+same target, while compact explicit and ordinary recurrent mechanisms match.
+The [fresh judge](learned-transfer-relation/JUDGMENT.md) finds that each focal
+two-press contrast reduces to one informative transition and closes this seven-
+detent comparison. [Synthesis](LEARNED_TRANSFER_RELATION.md) · [Closure brief](learned-transfer-relation/NEXT_BRIEF.md).
+No successor on this interface or empirical allocation is selected. The full
+objective remains active: learned geometry, persistent geometric loop repair,
+independent-column alignment/consensus, acquired transforms and practical recurrent
+benefits require further evidence. This round executed zero scientific work.
+
+**November 30 transfer-eligibility decision complete:**
+[SOAM-147](../tickets/SOAM-147-transfer-eligibility.md), P1/done/proceed, xhigh,
+shows analytically how bounded target evidence supports reuse without a copy label
+under a supplied relationship family. Source-inclusive contact savings come with
+residual predictive risk; explicit pooling and ordinary recurrence match.
+The [fresh judge](transfer-eligibility/JUDGMENT.md) closes this specialized recurrent
+comparison and retains its quantitative reference. [Synthesis](TRANSFER_ELIGIBILITY.md).
+The [one next recommendation](transfer-eligibility/NEXT_BRIEF.md) asks whether
+earlier unlabeled histories teach which object-relative action relationship
+transfers when final target evidence is held fixed. No successor or empirical
+allocation is selected. Zero scientific execution; learned geometry, persistent
+loop repair, column coordination, learned transforms and practical recurrent
+benefits remain unresolved. The full goal is active.
+
+**November 30 reader-benefit decision complete:**
+[SOAM-146](../tickets/SOAM-146-acquired-reader-benefit.md), P1/done/stop, xhigh,
+retains acquired discrete transport and local evidence on stipulated copies.
+The full joint laws preserve local revisions and ambiguity after reset, but explicit
+and ordinary recurrent controls match. A one-bit fixed-query control limits claims
+of general map acquisition. [Synthesis](ACQUIRED_READER_BENEFIT.md) · [Fresh judge](reader-benefit/JUDGMENT.md).
+The next recommended question is when target evidence warrants transfer without a
+copy label at lower lifecycle cost than direct acquisition. No successor is selected;
+zero scientific execution occurred and the full investigation remains open.
+
+**November 30 acquired-write locality decision complete:** [SOAM-145](../tickets/SOAM-145-acquired-write-locality.md),
+P1/done/stop, xhigh. Under the frozen stronger pointwise margins, a fixed
+sigmoid-linear reader on 16 places requires full row rank to permit both bit
+writes everywhere. A full-rank inverse can localize a write, but its displacement
+and computation must be counted; the apparent repair is not matched in norm to
+the harmful self-key write. The [fresh judge](write-locality/JUDGMENT.md) closes this performance
+comparison and retains site-local storage. No numerical work or recurrent advantage
+is established. [Synthesis](ACQUIRED_WRITE_LOCALITY.md) · [Conditional next decision](write-locality/NEXT_BRIEF.md):
+identify a concrete benefit of retaining an acquired reader and a meaningful common
+cost ceiling before further writer diagnosis. No successor is activated; the full
+reference-frame goal and historical empirical limitations remain open.
+
+**November 30 spatial-writing screen closed:** [SOAM-144](../tickets/SOAM-144-learned-spatial-write-screen.md), P1/done, xhigh,
+completed 74 fits, 816 starts and 1,789 windows. The [independent judge](spatial-write-screen/JUDGMENT.md)
+finds no learned arm meeting the joint criteria: A abstains, B interferes with
+other places despite correct assignment, and GRU misses masked uncertainty checks.
+The required exact-delta archive is incomplete; full protocol compliance is not
+certified. Sealed forecast failures remain interpretable. [Synthesis](SPATIAL_WRITE_SCREEN.md).
+One documentary locality comparison is recommended; no new numerical branch is
+activated. Earlier protocol/allocation entries retain their historical scope.
+
+**November 30 protocol closeout complete:** [SOAM-143](../tickets/SOAM-143-spatial-write-protocol-closeout.md), P1/done/proceed, high,
+accepts [protocol v1.1](../docs/LEARNED_SPATIAL_WRITE_DEVELOPMENT_PROTOCOL.md) for an owner allocation decision. The
+[fresh judge](learned-spatial-write-closeout/JUDGMENT.md) accepts the common address criterion, tolerance and complete
+verification inventory for both mechanisms. Planned totals are 74 fits, 816 starts
+and 1,789 windows, with zero scientific execution. The request is 6 CPU-hours,
+8 summed job-wall hours, 2 GiB and 128 MiB, CPU only; costs remain unprofiled.
+The closeout itself granted no allocation or empirical/integration gate; the later
+owner approval activates only SOAM-144.
+
+Historical November 30 investigation. **No learned recurrent spatial-memory advantage established.**
+Supporting research for [SOAM-056](../tickets/SOAM-056-learning-module-protocol.md).
+This does not complete its protocol, satisfy its acquisition prerequisites, or
+activate SOAM-057/058. The owner's current request authorizes investigating the
+full substrate question, including potential capabilities and efficiencies beyond
+the present Monty implementation. It supersedes the chat's generic recommendation
+to investigate sequential writing as the main next direction.
+
+**Paired design review complete:** [SOAM-138](../tickets/SOAM-138-recurrent-reference-frame-investigation.md)
+preserves two independent mechanisms, reciprocal critiques and an
+[independent judgment](reference-frame-review/JUDGMENT.md). A's rigid moment
+re-expression survives mathematical review but has no measured solver advantage.
+B's fixed relation dictionary cannot provide general reversible navigation under
+its stated bottleneck. Neither proposed numerical screen is selected. A shared-motion
+counterexample selected [SOAM-139](../tickets/SOAM-139-reference-frame-observability.md)
+as its next theory study: which fresh observations identify a persistent common
+object/frame relationship? The earlier report snapshot used in the first review
+remains at commit `087794d`; its twelve arithmetic fixtures remain closed.
+
+**Observability review complete:** the [SOAM-139 judge](reference-frame-observability-review/JUDGMENT.md)
+retains exact conditional information results but finds no positive-error guarantee
+or isolated need for stored calibration in the cold forecasts. That selected
+[SOAM-140](../tickets/SOAM-140-calibration-information-contract.md), one symbolic
+contrast of useful calibration information after reset under nonzero relative
+uncertainty. Both earlier numerical screens remain unselected.
+
+**Calibration-information review complete:** the [SOAM-140 judge](calibration-information-review/JUDGMENT.md)
+retains both ideal conditional contrasts: one phase bit changes optimal cold log
+loss from ln 2 to zero, with an explicit table attaining the same result. The fixtures
+are closed as performance competitions. Positive spatial tolerance requires the
+stated optical or manufactured support; continuous frame identification and any
+recurrent benefit remain unproved. The optical counterexample shows that complete
+finite coverage with interior-valued averages need not determine a shifted average.
+
+**Persistent loop-repair review complete:** [SOAM-141](../tickets/SOAM-141-persistent-loop-repair-design.md)
+retains two conditional corrections to acquired inter-site geometry. Its
+[judge](persistent-loop-repair-review/JUDGMENT.md) verifies a stable chain correction
+for constant velocity bias and exact joint spatial bounds under per-leg errors.
+Both change cold physical forecasts after reset. Cheap lazy updates reproduce
+these effects, so both performance comparisons close. Low optimization energy
+cannot validate correspondence, and independently plausible marginal midpoints can
+combine into an impossible map. Learned association, targeted writing and practical
+recurrent advantages remain open. No numerical allocation or successor follows
+from this closure.
+
+**Learned spatial-writing review complete:** [SOAM-142](../tickets/SOAM-142-learned-spatial-write-design.md)
+provides concrete rail-specific transition/association learning and a general
+plasticity learner with exact and conventional controls. Its
+[judge](learned-spatial-write-review/JUDGMENT.md) retains the designs and finds a
+false attribution path: a partial write to both aliases can improve the target
+by 21/256 in expected Brier loss while harming the other by only 5/256, even when
+it ignores the deciding cue. Zero selective address separation can coexist with
+perfect transplants. The joint-law witness and low-rank logit obstruction survive.
+The subsequent SOAM-143 closeout accepts the amended prospective test. The full
+goal and measured neural feasibility remain open.
+
+## Question and intended result
+
+How can recurrent dynamics themselves store and navigate feature/location models
+compatible with Thousand Brains Theory (TBT), including reference frames,
+action-conditioned navigation, loop closure, inter-column correlation/consensus,
+and transformations between frames? Which operations could become more capable or
+efficient, and which merely move an existing computation into neural notation?
+
+The focal hypothesis is an acquired spatial memory whose recurrent state performs
+the inference. Explicit, conventional recurrent and hybrid mechanisms are valid
+practical outcomes; a neural interface to an object-coordinate database does not
+by itself establish that recurrence supplies the memory. Explicit geometry,
+registration, graph memory and Bayesian inference are essential labeled controls.
+Fixed geometric wiring is permitted scaffolding, but its success would not
+demonstrate discovery of reference-frame organization.
+The initial sensory projection remains fixed. Functional variables below do not
+require disjoint populations or prove overlapping neurons.
+
+## What the sources establish
+
+Primary sources checked November 29. Monty repository inspection is pinned to
+[`a82d8a087240d03723a64c981187ec5cee6d556e`](https://github.com/thousandbrainsproject/tbp.monty/commit/a82d8a087240d03723a64c981187ec5cee6d556e),
+whose recorded commit date is November 25. Documentation is not a measured profile
+of runtime or a complete account of the team's unpublished research.
+
+| Evidence | Implication for this investigation | Limit |
+| --- | --- | --- |
+| [Monty learning modules](https://docs.thousandbrains.org/docs/learning-modules) learn feature arrangements and communicate object/pose hypotheses. | Preserve the sensorimotor and pose contract while replacing internal storage/inference. | Functional compatibility is not binary/API compatibility or biological validation. |
+| [Implementation overview](https://docs.thousandbrains.org/docs/learning-module) describes graph memory as one implementation, displacement sampling limitations, and rotation search in feature matching. | Test generalization across sampling paths and the cost of pose inference. | The difficulties are documented; a recurrent advantage is a hypothesis. |
+| [CMP](https://docs.thousandbrains.org/docs/cortical-messaging-protocol) communicates hypotheses in a common reference frame without sharing internal object models. | Columns can have different internal neural representations; pose-aware messages are sufficient in principle. | Identity correspondence and frame calibration cannot be assumed free. |
+| [Pinned frame-transform documentation](https://github.com/thousandbrainsproject/tbp.monty/blob/a82d8a087240d03723a64c981187ec5cee6d556e/docs/how-monty-works/monty/reference-frame-transformations.md) describes sensor-offset correction and assumes simultaneously learned, aligned model frames for its voting example. | Independently acquired model frames are a concrete registration challenge worth investigating. | This is a documented assumption of that implementation, not a claim that TBT forbids independent frames. |
+| [Pinned hypothesis displacer](https://github.com/thousandbrainsproject/tbp.monty/blob/a82d8a087240d03723a64c981187ec5cee6d556e/src/tbp/monty/frameworks/models/evidence_matching/hypotheses_displacer.py) rotates displacement for each pose hypothesis, moves its location, and obtains feature/pose evidence from nearby graph nodes. | The replacement target is explicit: action transport plus spatially conditioned memory access and evidence update. | Existing inference already carries state across time; “recurrent” must denote a changed neural mechanism, not merely iterative software. |
+| [Lewis et al., 2019](https://www.frontiersin.org/journals/neural-circuits/articles/10.3389/fncir.2018.00121/full) propose cortical location codes and displacement operations for object composition. | Location, movement and relationships between object spaces belong in the design. | These are theoretical cortical mechanisms; the article does not validate our substrate. |
+| [Burak and Fiete, 2009](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000291) demonstrate path integration in specified continuous-attractor networks, with noise and boundary limitations. | Continuous manifolds provide a serious candidate for transporting location state. | They do not by themselves learn object memories, handle arbitrary 3D poses, or perform column consensus. |
+| [Whittington et al., 2020, TEM](https://pmc.ncbi.nlm.nih.gov/articles/PMC7707106/) combine action-dependent structural transitions and associative attractor memory, testing relational generalization and loop inference. | This is a close computational precedent and a serious baseline family. | It is not a demonstrated replacement for Monty's 3D multi-column interface; count its learned prior and memory matrices. |
+| [TBT 2.0, v2, August 2026](https://arxiv.org/abs/2507.05888v2) proposes thalamic frame conversion and long-range interactions for composition. | Include current theory of frame conversion and compositional communication, not only the 2019 formulation. | The proposed biological assignments are not requirements for a software implementation. |
+| [Leadholm et al., 2026](https://pubmed.ncbi.nlm.nih.gov/41945800/) report Monty recognition/pose, policy, voting and rapid-learning results. | Use a competent modern Monty baseline; its capabilities are not absent merely because it uses explicit memory. | Abstract reviewed; full experimental configurations remain to be audited before a benchmark comparison. |
+
+Our [WR1](WRITER_REPAIR.md) and [WR2](WRITER_RETRIEVAL.md) establish a useful
+corrective storage mechanism on supplied categorical keys: ordinary resolving
+recall rises from 578 to 1,018 out of 1,024. They do not establish geometric
+relations between keys, learned action operators, frame transformations or online
+object formation. Their all-accepted/half-wrong ambiguous outcomes make raw
+completion strength unsuitable as confidence. The [November 25 clarification](../docs/requests/substrate_first_2026_11_25.md)
+keeps the investigation at the substrate level rather than jumping to active sensing.
+
+## The representation must have two kinds of stability
+
+An object memory must preserve learned distinctions. A location representation
+must also move smoothly under a displacement. Making every sampled location an
+isolated strong attractor can impede that movement: activity snaps to familiar
+samples rather than representing intervening positions. Conversely, an unconstrained
+integrator may navigate smoothly while losing feature bindings and accumulating drift.
+
+The candidate is therefore an **object-conditioned continuous state geometry with
+associative feature constraints**. Recurrent dynamics should contract errors
+transverse to a valid pose manifold, while retaining approximately neutral directions
+along it when there is no motion or new evidence. Action inputs drive those tangent
+directions. Sensory evidence corrects position on the manifold and changes the
+relative support of competing object/pose hypotheses. This is a design hypothesis,
+not a claim that the current writer already supplies such a manifold.
+
+Let a hypothesis be `h=(o, X, s)`: object/model identity, pose `X in SE(3)`, and
+optional object state `s`. A column's transient recurrent variables `r` encode a
+bounded collection or distribution of such hypotheses. Persistent parameters `W`
+encode acquired feature/pose relations; `theta` defines transition and readout
+operators. A proposed update decomposition is
+
+`r^-_(t+1) = Flow(f_theta, r_t, executed_motion_t)`
+
+`d r / d tau = f_stabilize(r; W) + f_sensory(r, y_(t+1); W) + f_votes(r, messages)`.
+
+The first equation transports state using actual movement estimates. The second
+performs bounded inference relaxation. Neither writes persistent parameters. An
+imagined action follows a separate transient branch; its generated observations
+cannot become training evidence. Desired successor state is a goal input, distinct
+from an estimate of the current state and from motor execution authority.
+
+This initial decomposition is a design template, not an implemented neural rule.
+The later conditional constructions and limits are assessed in the final account
+above; no new implementation is selected here. A global symmetric energy is not
+assumed for the driven system.
+
+## Reference frames and action-conditioned navigation
+
+Use homogeneous transforms `T_AB` mapping coordinates in frame B to frame A.
+Composition is `T_AC = T_AB T_BC`. If sensor S observes feature F, then
+
+`T_MF = T_MB T_BS T_SF`,
+
+where B is a common body/world reference and M is a hypothesized model frame.
+Only estimated sensor pose and sensed feature pose are inputs. The true object
+frame belongs to the evaluator. If B moves, time-indexed transforms must also
+transport past observations into a common frame; subtracting coordinates expressed
+in different body frames is invalid.
+
+For a static object and two locations expressed in the same common frame,
+`delta_x_M = R_MB delta_x_B`. Translation of a frame affects points, not displacement
+vectors. A right-multiplied body-frame action increment satisfies
+`X_(t+1)=X_t exp(hat(xi_t))`; a spatial-frame increment acts on the left. The
+convention must be fixed before implementation. Commanded movement is not always
+executed movement; slipping and uncertain odometry must be represented explicitly.
+
+For a neural encoding `phi(X)`, action transport `U_Delta` should satisfy
+
+`U_Delta phi(X) approximately equals phi(X Delta)`.
+
+The meaningful tests are composed movements, inverse movements, unfamiliar paths,
+and prediction at unsampled locations. Euler-angle addition cannot substitute for
+SE(3) composition. Translations commute in a common fixed frame; general rotations
+and translations do not. Action-shuffled and action-removed controls must lose the
+appropriate directional behavior.
+
+One concrete translation code is `z_k(x)=exp(i k dot x)`. Its update is
+`z_k(x+delta)=exp(i k dot delta) z_k(x)`, realizable as coupled sine/cosine rotations.
+This gives exact algebra under supplied frequencies, not learned geometry or an
+attractor guarantee. Multiple spatial scales can reduce ambiguity within a declared
+domain; they do not provide unbounded unique coordinates at finite precision.
+
+There is an important rotation obstruction: translating a fixed Fourier code stays
+in its basis, but rotating coordinates requires frequencies `R^T k`. A finite set
+of nonzero frequencies cannot be closed under every 3D rotation. Thus a translation
+code alone is not a complete pose code. Options are a separate orientation state
+with conditioned movement, an approximate equivariant basis with measured interpolation
+error, or learned action operators whose composition error is tested. We must not
+claim arbitrary frame transformations from phase shifts alone.
+
+## Feature binding and acquisition
+
+An associative state binds object/context, location/pose and fixed sensory features.
+Possible implementations include conjunctive populations or factorized/tensor
+bindings with recurrent cleanup. Count the binding expansion and all readouts;
+calling a large tensor a compressed code is not compression.
+
+The improved writer could correct violated feature-location associations, but
+training only clean fixed-point inequalities is insufficient. Preservation must
+also cover neighboring locations and transport consistency. Proposed pressures are
+grounded next-feature prediction, masked feature completion, action composition,
+inverse consistency, and retention after state reset. Constraints inferred from
+imagined paths are regularizers, not additional grounded observations.
+
+Begin with declared object-episode boundaries and sensor calibration if needed.
+That would test acquired geometric memory with supplied segmentation. It would
+leave object discovery, independent frame alignment and cross-time identity unresolved.
+Later removing that scaffolding requires explicit experiments; an oracle object
+label must never silently enter retrieval. Offline prior learning, persistent
+object acquisition, transient inference and action selection must have separate
+exposure and resource accounts.
+
+## Loop closure has three different meanings
+
+1. **Transport consistency:** a physically closed sequence of relative transforms
+   returns to the starting neural location. This checks integration algebra and
+   drift, without demonstrating recognition of a revisited place.
+2. **Evidence-based relocalization:** a familiar feature configuration shifts a
+   drifted belief toward its previously learned location. Test aliases, repeated
+   features, wrong-object distractors and withheld return paths. A supplied loop
+   flag or endpoint reset invalidates this claim.
+3. **Persistent reconciliation:** later evidence corrects conflicting stored
+   feature-location relationships acquired under drift. This is a writing or
+   consolidation operation, distinct from read-only inference. Preserving every
+   earlier noisy coordinate is not the right objective; preserve grounded evidence
+   and assess whether the revised geometry predicts future observations better.
+
+The complete goal includes all three. Success on the first does not complete loop
+closure. Repeated identical features create a genuine identifiability limit:
+recurrence cannot choose the true loop when two worlds yield the same observations
+and actions. Preserve ambiguity until discriminating evidence arrives.
+
+## Cross-column correlation and consensus
+
+Columns need agreement about object/instance/state and relative pose, not identical
+neuron vectors. Two independent representations can differ by a coordinate gauge,
+a neural basis change, or a permutation of acquired object identities.
+
+For spatial fields already expressed in compatible coordinates, a proposed
+registration score is
+
+`C_ij(T) = integral p_i(x) p_j(T^-1 x) dx`.
+
+For translation-only periodic fields this is a cross-correlation. Full 3D rigid
+registration additionally searches or infers rotation; multimodal features need
+a learned or supplied comparison space. This formula describes alignment, not a
+complete calibrated fusion rule. Correlating raw hidden vectors from independently
+trained columns has no invariant meaning without an alignment map.
+
+Distinct sensor contacts also require displacement correction. If column j's
+contact has model location `x_j` and its model rotation is `R_MB`, then column i's
+predicted location in that same model is
+`x_i = x_j + R_MB (p_i^B - p_j^B)`. Only after this correction may model-frame
+registration be applied. Simultaneous co-acquisition can supply aligned frames as
+a control; independently acquired frames require estimating their transform from
+correspondences and motion. Repeated/symmetric objects may admit several transforms.
+
+Use messages carrying multiple object/pose/state hypotheses, source and observation
+provenance, and calibrated support. For conditionally independent fresh evidence,
+`q(h) proportional to p(h) product_i L_i(h)` is the reference fusion rule. Multiplying
+already-fused posteriors repeatedly counts shared evidence again. A message schedule
+or cavity-message scheme must prevent feedback from creating false certainty;
+correlated sensors need explicit treatment rather than an independence claim.
+
+A single attractor winner can prematurely erase alternatives. Separate marginals
+over identity and pose can also invent false identity-pose combinations. Maintain
+their joint binding, with all packets/particles/neurons charged. A recurrent
+multi-peak field is a candidate implementation, not evidence of cheap uncertainty.
+
+## Frame translations, composition and reuse
+
+For model frames M and N, `T_NF = T_NM T_MF`. A neural transform `V_T` should preserve
+feature predictions and satisfy approximate identity, inverse and composition
+relations. Test `V_AB V_BC` against `V_AC`, using a fixed convention for which
+coordinates each operator accepts. Include rotations, translations, reversed
+composition, repeated parts and independent frame origins.
+
+Global gauge is not observable from local relational experience. Compare inferred
+geometry up to a single allowed alignment fitted on designated calibration data,
+then score held-out points without re-fitting per trajectory. Re-aligning every
+prediction could hide drift. A generic arbitrary rotation/translation matrix per
+object or frame is persistent learned state and must count in the memory budget.
+
+The potential benefit is reusing a learned part and its dynamics in different
+assemblies without copying every feature. Explicit hierarchical graphs can also
+do this. A recurrent claim requires better transfer or cost under equal acquired
+information, plus interventions showing that the shared learned structure causes it.
+
+## Candidate advantages and the comparisons they must survive
+
+| Candidate advantage | Mechanism hypothesis | Strong alternative / failure mode | Evidence needed |
+| --- | --- | --- | --- |
+| Less pose-search work | Action transports a compact continuous belief; recurrent sensory correction refines it. | A particle filter or optimized graph matcher already transports hypotheses; more neural settling can cost more. | Equal accuracy/false-match rates, measured latency, operations, peak memory and acquisition cost across pose ambiguity. |
+| Robust partial/noisy access | Learned feature-pose constraints jointly correct state. | Conventional likelihood fusion explains the gain; attractors amplify the wrong alias. | Matched evidence, held-out corruption, false-loop and accepted-wrong guards; lesion the feedback path. |
+| Reuse across objects and actions | Shared geometric operators plus fast associative binding. | Supplied coordinates or pretrained structural priors explain generalization. | New bindings after reset, novel action compositions, prior/exposure matching and a TEM-style control. |
+| Registration of independently learned column frames | Coupled alignment dynamics infer transform and correspondences. | Explicit rigid registration provides the same answer more cheaply. | Unknown frame origins/orientations and identity correspondences; compare registration accuracy and total communication/compute. |
+| Continuous state-aware consensus | Joint object/pose/state dynamics predicts compatible states. | Ordinary state-space filtering suffices; recurrent consensus becomes self-reinforcement. | Moving/articulated object cases, stale/conflicting votes, duplicate-evidence tests and calibrated ambiguity. |
+| Lower memory growth | Learned shared structure amortizes repeated geometry. | Extra weights, replay, decoders and active hypotheses exceed graph storage; distinct memories interfere. | Usable recall/retention per total stored byte over declared loads, including training and calibration memory. |
+
+Monty's pinned [vote-on-state work item](https://github.com/thousandbrainsproject/tbp.monty/blob/a82d8a087240d03723a64c981187ec5cee6d556e/docs/future-work/voting-improvements/vote-on-state.md)
+is open and explicitly concerns object state in voting. It is a concrete capability
+target, not proof that recurrence is required. None of these advantages is measured
+by this investigation. Dense recurrence costs roughly `O(K N^2)` per inference
+step and `O(N^2)` stored weights before readouts; a sparse implementation costs
+according to visited edges, not merely the number of active units. Graph retrieval
+cost depends on indexing and the hypotheses actually tested. Compare measured work,
+not neuron counts against database entries.
+
+## Historical initial alternatives and proposed work
+
+This initial proposal was followed by the documented studies and closures above.
+It is preserved as design history; the final account above owns the architectural
+conclusion and does not reopen this write-and-transport proposal.
+
+**Preferred mechanism to investigate:** action-equivariant recurrent state with
+associative feature constraints, retaining joint ambiguity. First determine whether
+memory writing preserves a navigable geometry at all. This is the uncertainty that
+most changes the architecture choice: a powerful static writer could destroy the
+very transport structure the spatial system needs.
+
+**Serious neural alternative:** ordinary learned action recurrence with TEM-style
+fast associative memory and explicit uncertainty. It may provide the benefit without
+an engineered continuous attractor or a special gated organization mechanism.
+
+**Competent simpler alternative:** explicit object-relative feature memory plus
+pose-belief filtering, rigid registration and controlled message passing. Preserve
+it as a possible winning implementation, not just a weak baseline.
+
+The smallest proposed empirical study is a **write-and-transport interference test**:
+acquire local feature/pose associations on a small object, transport through held-out
+action sequences, and query features after revisits and state reset. Compare memory
+writing with a frozen transport backbone against writing that can alter that backbone,
+plus the conventional reference. Supplied calibration and initial frame conventions
+must be disclosed. Its endpoint must jointly require retained feature recall and
+accurate action transport; either alone can produce false success. It does not
+replace the full multi-column or independent-frame questions.
+
+Before a numerical protocol, finish the algebraic feasibility audit: explicit
+state/update/readout equations, tangent-versus-transverse stability, 3D transform
+composition, phase aliases, multi-hypothesis binding and duplicate-evidence behavior.
+These are finite analytical checks, not fitted trajectories. Then use fixture
+timings to freeze one bounded development allocation and endpoint/guardrail precision
+rules. No fits, parameter sweep or renewed historical allocation is selected here.
+
+If geometry survives writing but recall fails, investigate associative binding.
+If recall survives but transport fails, revise the learning constraint or separate
+protected transport from writable associations. If both work but the explicit
+reference is cheaper, retain a hybrid or conventional implementation unless another
+measured capability justifies recurrence. Only then route a fresh selected study
+toward loop reconciliation or independently acquired two-column registration.
+
+## Adversarial review and current completion audit
+
+### Finite analytical audit contract
+
+Before executing any arithmetic audit, fix the following inventory: SE(3) chain
+and inverse; noncommuting rotation/translation; sensor-offset transfer between
+independently chosen model frames; a closed transform loop; Fourier translation
+composition and periodic aliasing; a non-closed rotated frequency basis; local
+radial/tangent stability of a phase oscillator; inconsistency between independently
+stable phase modules; pinning by an added periodic memory potential; false joint
+hypotheses from independent marginals; duplicated-evidence overconfidence; and
+ambiguous cross-correlation peaks. These twelve checks use hand-constructed values,
+no random seeds, no fitting, no trajectories, no benchmark data and no parameter
+search. Scalar/matrix identities use absolute tolerance `1e-12`. Counterexamples
+pass only when they expose the stated failure, not when a memory model succeeds.
+One script invocation plus one exact deterministic-result repeat is the complete
+inventory; a code defect may be fixed and disclosed. These checks cannot establish
+empirical capabilities, efficiency, capacity or biological validity.
+
+### Audit result
+
+All twelve [script checks](reference-frame-investigation/audit.py) passed, and their
+complete numerical result records repeated exactly. [First receipt](reference-frame-investigation/audit.json)
+and [repeat receipt](reference-frame-investigation/audit-repeat.json) include source
+SHA-256, source commit `954dd7fcbb19b0563e9939808dd5d86848c678e2`, dirty-worktree
+disclosure, Python 3.12.13, NumPy version and timing. These are finite primary-agent
+arithmetic checks, not an independent empirical replication or a trained model.
+
+Exact integer-valued transform examples have zero composition/transfer residual.
+The Fourier composition/alias residual is `1.57e-16`. The constructed stable
+oscillators have eigenvalues `[-4, 0]`, yet inconsistent modules have a binding
+residual `0.299` with essentially zero radial flow. The pinning example has commanded
+velocity `0.2` but zero flow at a locally stable equilibrium. Factoring two correctly
+bound alternatives creates `0.5` probability on impossible pairings. Counting the
+same likelihood twice changes a posterior from `0.9` to `0.9878`. Periodic
+cross-correlation has two equally good shifts. These witnesses substantiate the
+specific pitfalls; they do not establish how often any will occur in a learned model.
+
+The strongest simpler explanation is that supplied SE(3) algebra does all navigation
+and a conventional memory does all association. A meaningful intervention must
+remove or perturb the recurrent transport/feature coupling while preserving inputs,
+readouts and parameter/resource controls. If performance is unchanged, the neural
+mechanism has not earned the claim.
+
+A counterexample to “stronger attractors solve spatial memory” is a distinct basin
+at every observed location: it restores stored samples but can pin movement and
+misrepresent unobserved positions. A counterexample to “agreement means evidence”
+is two columns echoing one ambiguous observation until they share a confident error.
+An evaluator can report false success by providing object IDs, true pose, loop flags,
+or per-trajectory alignment; by measuring only decoded pose; or by hiding copied
+hypothesis state and replay storage.
+
+The current adopted-goal completion assessment appears in the opening account
+above. This historical finite audit is retained with its original scope; its
+fixtures do not independently validate the later mechanisms or empirical studies.
+
+## Historical initial work record
+
+Read current priorities, SOAM-056–058, the research specifications and north star,
+WR1/WR2 and the substrate-first clarification. Inspected official Monty documents,
+the pinned repository tree, displacement implementation and frame/voting documents;
+reviewed the primary continuous-attractor and TEM precedents. No scientific runs or
+existing code edits were performed. Local Qwen extraction job
+`687578a7a7db4809aa252fc9bcfae8f7` completed but conflated source boundaries and was
+rejected; conclusions above use direct checked evidence. The first guessed Monty
+source path returned 404; the pinned tree resolved its current package location.
+No complete time/resource telemetry is available for this review.
+
+Validation commands: `UV_CACHE_DIR=/private/tmp/soam-uv-cache uv run --no-sync python
+reports/reference-frame-investigation/audit.py OUTPUT` for the two fixed outputs;
+exact JSON `checks` comparison; `uv run --no-sync ruff check
+reports/reference-frame-investigation/audit.py`; `uv run --no-sync python
+scripts/check_tickets.py` (138 tickets/two templates); and `git diff --check`.
+All uv commands used the same temporary cache override. The default uv cache was
+not writable in the sandbox; using the existing environment with `--no-sync` and
+a temporary cache resolved this without installing dependencies. Full fitting tests
+were not run: no existing implementation changed and no scientific fit was performed.

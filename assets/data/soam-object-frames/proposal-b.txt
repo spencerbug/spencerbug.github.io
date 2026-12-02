@@ -1,0 +1,162 @@
+# Proposal B: retained distributions over acquired rigid assemblies
+
+**SOAM-159 · independent B · December 2, 2026 · paper design only.**
+
+Interaction can identify previously unknown feature grouping and intrinsic geometry under the finite law below. A specified recurrent probability circuit retains that learning in plastic synapses and produces coherent cold predictions. Its exact explicit equivalent is substantially more natural: this construction provides a conditional functional account, not a practical argument for neuronal enumeration. I recommend rejecting the enumerated circuit as the implementation architecture while retaining explicit joint rigid-assembly memory as the reference for this acquired-organization question.
+
+## 1. Question, scope and supplied structure
+
+The question is whether experience teaches **which features move together and their enduring relative arrangement**, not merely where a known object currently lies. The design establishes that service in an exhaustive finite model family; it does not establish efficient compression, learned rigidity, continuous geometry, autonomous exploration or biological plausibility. The full [owner goal](../../docs/requests/reference_frame_goal_2026_12_02.md) remains active. SOAM-141/144/153/156/158 and their allocations stay closed.
+
+The [programme audit](../reference-frame-program-audit/JUDGMENT.md) identifies supplied enrollment roles as a material limitation. The [storage judgment](../spatial-storage-sufficiency/JUDGMENT.md) requires a complete retained state and a grounded cold conditional. Both motivate the present construction. No old map-repair formula is repurposed as object acquisition.
+
+### Finite physical and observation law
+
+Let the calibrated robot-body plane contain integer sites
+\(W=\{-4,\ldots,4\}^2\), with \(G=|W|\). There are between one and \(K=6\) detectable pads. Each has a fixed feature in \(\{\alpha,\beta\}\); repetitions are unrestricted. An unknown partition groups the pads into rigid mechanical components. Invisible links impose rigidity; they provide no visual segmentation. Pads do not overlap. Links themselves have no sensed appearance or collision effect. This ideal apparatus is supplied, not learned physics.
+
+A physical configuration consists of an unordered colored point set and its unknown partition. For each block, canonicalize the colored relative coordinates under integer translation and the four quarter-turn rotations. A model \(m\) is the unordered multiset of these intrinsic component templates. The finite model universe \(\mathcal M\) contains **every** model obtainable from every admissible colored configuration and partition in \(W\). It is not a list of the actual objects. Let \(\mathcal C(m)\) contain all distinct nonoverlapping embeddings of that model in \(W\), quotienting component permutations and template symmetries. Initially choose \(m\) uniformly from \(\mathcal M\), then \(c\) uniformly from \(\mathcal C(m)\). These priors, including their complexity bias, are supplied.
+
+A scan chooses a mask uniformly from all subsets of \(W\), independently of the hidden scene. It returns exactly the empty/\(\alpha\)/\(\beta\) reading at each masked site. Coordinates are measured relative to the calibrated body, not object/world-pose labels. A contact list, if serialized, is freshly permuted; its indices have no cross-time meaning. This sensor supplies accurate local geometry and negative evidence at masked empty sites. It supplies neither component count nor membership.
+
+The policy selects uniformly among currently observed occupied sites \(p\), then uniformly among four unit translations, two quarter-turn rotations about \(p\), and hold. With no visible contact it holds. A clamp engages the pad at \(p\). A successful command moves its entire rigid component by the requested transform, leaving every other component unchanged. A command fails without moving anything if the resulting pads leave \(W\) or overlap another component. The robot reports engagement/success and its measured executed clamp transform; it does not report which other pads moved. Endpoint collision checking, ideal motion without incidental contact forces, and this calibrated manipulation primitive are substantial supplied scaffold. Unseen component membership and poses remain latent. The controller never chooses an object identifier.
+
+There are two acquisition actions, each followed by a fresh scan. At this fixed, scene-independent time all live neural activities are cleared. The same component inventory is independently rearranged by drawing a fresh uniform \(c\in\mathcal C(m)\); the realized rearrangement is unobserved. Return uses the same scan/action law for two actions. The known return boundary reveals no segmentation or count, and the policy never selects coverage using hidden membership. “Same inventory” is a stated retention environment, not a supplied correspondence. Unvisited pads and untested groupings retain uncertainty.
+
+This law includes all examples below with positive probability. They are hand-selected logical witnesses, not representative samples or an allocation. Learned quantities are the posterior over component number, feature content, grouping and intrinsic geometry, plus inferred current embeddings. Calibration, geometry algebra, action effects conditional on membership, finite precision alphabet and capacity ceiling are supplied.
+
+## 2. Concrete recurrent mechanism and retention
+
+Use one rate unit for each complete state \(s=(m,c)\), not one independent slot per purported object. Write \(S=\sum_m|\mathcal C(m)|\) and \(H=|\mathcal M|\). Fixed circuitry includes the complete template/state dictionary, a sensory consistency gate, action-dependent sparse connections, and pooling connections from state units to model units. Its large installed dictionary is explicitly charged below.
+
+For observation \(y\), define
+
+\[
+D_y(s)=\mathbf1\{\text{the colored occupancy of }c
+\text{ agrees with every measured site in }y\}.
+\]
+
+For a commanded action \(a=(p,u)\) and observed execution report \(z\), define the recurrent connection
+
+\[
+T_{a,z}(s',s)=\mathbf1\{m'=m,\ c'=F_a(c),\ z=Z_a(c)\}.
+\]
+
+Here \(F_a\) is completely specified: find the partition block containing the measured coordinate \(p\), transform that block, test the two legality conditions above, and otherwise leave \(c\) unchanged. \(Z_a\) returns the resulting success/transform report. Thus the circuit's connections do not consult actual hidden membership; each alternative predicts its own outcome. Invalid engagement predicts failure. No learned tracking correspondence is supplied.
+
+Persistent synapses \(w_m\geq0\), summing to one, encode the acquired distribution over whole inventories. They initially equal \(1/H\). A tonic input through \(w_m\) and fixed fanout \(1/|\mathcal C(m)|\) initializes cold state rates. For the first scan and subsequent real events:
+
+\[
+r_0(m,c)=\mathcal N\!\left[D_{y_0}(m,c)
+\frac{w_m}{|\mathcal C(m)|}\right],
+\qquad
+r_{t+1}=\mathcal N[D_{y_{t+1}}T_{a_t,z_t}r_t],
+\tag{1}
+\]
+
+where \(\mathcal N(v)=v/(\mathbf1^Tv)\). Multiplicative sensory gates, nonnegative weighted summation and one divisive-inhibition pool implement (1). The previous state rate is the recurrent input; no unspecified learned function produces its likelihood. Zero normalizer reports model inconsistency instead of inventing a winning object.
+
+After each **new grounded** event, model-pool rates \(v_m=\sum_{c\in\mathcal C(m)}r_t(m,c)\) drive the explicit plastic rule
+
+\[
+\Delta w_m=\eta\,1\,(v_m-w_m),\qquad\eta=1.
+\tag{2}
+\]
+
+This is a tonic-presynaptic delta write to the corresponding model synapse, not insertion of a supplied cluster label. During a continuous block, filtering advances the existing \(r_t\); it does not reinitialize from the newly written \(w\) and reuse old evidence. At return, all state/model-pool activities and temporary normalizers vanish. Only \(w\), fixed circuit metadata and the event high-water mark survive. Equation (1) starts anew using the rearrangement law. The model weights retain evidence-supported feature/geometry bundles, including incompatible bundles when unresolved.
+
+Induction on (1) gives the exact posterior over \((m,c)\) under this law: the matrix predicts a real execution, the gate conditions on a real scan, and normalization conditions once. Equation (2) retains its model marginal. Since rearrangement makes the next configuration independent of previous configurations conditional on \(m\), that marginal is an **exact sufficient statistic for the declared return**. No acquisition trajectory archive is retained by this circuit. This sufficiency is a consequence of the explicit rearrangement law; arbitrary activity loss while the scene remains in its previous pose would require retaining the joint \((m,c)\) posterior. Using only \(w\) there would lose information.
+
+For a joint future query \(Q\), propagate a disposable copy of \(r\) through the same physical transitions. \(Q\) specifies masks and a public action policy tree whose targets depend only on visible contacts. For each initial alternative, let \(f_Q(s)\) be its whole resulting observation/execution sequence, conditioning on query random choices. Then
+
+\[
+P(Y_Q=y\mid\text{public history})=
+\sum_s r_s\,\mathbf1\{f_Q(s)=y\}.\tag{3}
+\]
+
+Every forecast component shares one initial inventory/configuration alternative. Equation (2) is disabled on imagined branches. Monotonic sensor event numbers suppress duplicate delivery; additional solver cycles never create another observation. Policy probabilities conditional on already observed contacts add no new scene evidence.
+
+This is an exhaustive probabilistic recurrent realization with plastic memory, not an associative attractor or a claim of compressed neural discovery. Its basis contains all possible content; experience learns which relational content is supported. It does not create new representational primitives. A geometry codebook is therefore part of its storage, not free knowledge hidden behind \(w\).
+
+## 3. Hand-checked acquisition and cold witnesses
+
+All pads here have the identical feature \(\alpha\). Initial full-scan positions are
+
+\[
+R=\{(0,0),(1,0),(0,2),(1,2)\}.
+\]
+
+In history \(h_H\), clamp \((0,0)\) and translate by \((0,-1)\). A full scan shows exactly the bottom two pads displaced. Next clamp \((0,2)\) and translate by \((0,1)\); exactly the upper two move. This identifies two unit-length dimers. In history \(h_V\), the first same command instead moves the two left pads. Clamp \((1,0)\) and translate by \((0,-1)\); the two right pads move. This identifies two length-two dimers.
+
+No identity tracking is needed for this deduction. For these commands every displaced original site maps to a previously empty site, and the full scans expose every pad. Under the declared primitive, the moved subset is exactly the clamped component. Both histories therefore narrow \(w\) to their different intrinsic inventories; this is an enduring change in grouping/geometry evidence, not an activity-only pose correction.
+
+After reset and independent rearrangement, give **both learners the identical public full scan \(R\)** and the identical command \((0,0)\mapsto(0,-1)\). The fresh rectangle alone does not distinguish the two inventories. Earlier learning does: unit dimers can cover it only horizontally, length-two dimers only vertically. The joint predicted occupancy at
+
+\[
+((1,-1),(1,0),(0,1),(0,2))
+\]
+
+is respectively
+
+\[
+h_H:\ (1,0,0,1),\qquad h_V:\ (0,1,1,0).
+\]
+
+Both are successful legal actions. Setting the retained \(w\) back to its pre-acquisition prior removes this distinction. The later contacts supplied locations but did not supply their grouping; the earlier interventions supplied the missing relation. The retained model also supports different orientations and action compositions through supplied geometry, rather than merely retrieving these trajectories.
+
+**Ambiguity under the same law.** After \(h_H\), let the cold full scan instead be the unit square
+\(\{(0,0),(1,0),(0,1),(1,1)\}\).
+Two unit dimers admit exactly two distinct embeddings: horizontal pairing and vertical pairing. Quotienting indistinguishable component swaps and endpoint reversals prevents artificial multiplicity. The declared uniform embedding law gives each probability \(1/2\). Clamp \((0,0)\), translate by \((-1,0)\), and jointly query occupancy at \(((1,0),(0,1))\). Horizontal pairing gives \((0,1)\); vertical pairing gives \((1,0)\). Thus (3) assigns half to each and zero to \((0,0)\) and \((1,1)\). Independent marginal predictions would assign positive mass to impossible combinations. A single winning slot assignment would discard a warranted alternative.
+
+No semantic instance names are identifiable for the identical dimers. Distinctive acquired structures can support identity hypotheses; indistinguishable duplicates support an equivalence class. Rigidly coupled nominal bodies are likewise one addressable mechanical component under this apparatus. Its observations cannot decide whether an invisible rigid connector joins “two objects” or belongs to “one object.” Gauge choices and component names have no predictive content.
+
+## 4. Limits, alternatives and adversarial checks
+
+**Stability and finite precision.** Nonnegative transition/gating and normalization preserve the probability simplex, but this is not an attraction or learning-stability theorem. Conditioning can amplify error: for two incoming distributions with \(\ell_1\) difference \(\delta\), likelihood bounded by one and evidence probability \(Z>0\), their normalized posteriors differ by at most \(2\delta/Z\), when both normalizers exist. Rare evidence makes this bound weak. Rounding a small surviving hypothesis to zero can cause later false impossibility; clipping to a winner is not an uncertainty-preserving approximation.
+
+The finite deterministic law permits exact rational bookkeeping. Let \(L\) be the least common multiple of all \(|\mathcal C(m)|\). Unnormalized weights for acquisition and the single independent return can use a common denominator dividing \(H L^2\): initial denominators divide \(HL\); deterministic filtering sums/deletes mass; the one rearrangement introduces at most another factor dividing \(L\). Integer numerators, shared denominators and exact rational readout therefore need finite, potentially enormous bit width \(b=O(\log H+2\log L)\). This is a digital realization of the rate equations, not an analog precision promise. A floating implementation would require a separately bounded approximation contract.
+
+The capacity boundary is exact: more than six pads, new feature categories, non-quarter-turn geometry or nonrigid connections lie outside the installed family. Empty support flags a mismatch only if it becomes observable; otherwise a wrong family can remain confidently wrong. Learning is selection within the full family, without a compactness guarantee.
+
+**Strongest simpler explanation.** A sparse explicit posterior over rigid assemblies computes precisely (1)–(3), storing canonical colored point sets, uncertain partitions/poses and weights. It can generate alternative assignments from public constraints, factor independent components when justified, quotient symmetries and cache transitions. It need not instantiate all zero-mass neurons or claim that sparsity always survives ambiguity. This is the competent exact control, with identical priors, observations and supplied geometry. Equality with this control is a correct outcome, not grounds for inventing harder noise or unknown geometry.
+
+**Ordinary learned recurrent control.** A conventional GRU can consume fixed occupancy/mask encodings and executed actions, with an autoregressive joint scan decoder. Give it a charged persistent buffer of all real acquisition events and cold replay from zero hidden state, rather than making reset automatically erase its information. Train its slow parameters using public next-observation likelihood on separate inventories; no component/pose supervision is available. A persistent task adapter may additionally be updated by gradient descent on the same grounded likelihood, with its optimizer and replay charged. Predictive rollout freezes both adapter and buffer. This is ordinary learned recurrence with explicit retention; its success, calibration and optimization are unproved. An independent-bit decoder would be an incompetent control for the square case.
+
+**Mechanism counterexample.** Outside the primitive's guarantee, friction or a second gripper can move separate bodies together. Correlated motion then need not identify rigidity. The proposed inference would be overconfident if it treated such data as generated here. Adding that physics is a new law, not evidence against the conditional witness. Inside the law, untouched or symmetrically observed components remain unresolved; two acquisition actions do not ensure identification across the population.
+
+**Evaluator false success.** Supplying the moved subset, persistent pad IDs, true component count, a targeted hidden-object curriculum, or the correct post-reset permutation turns acquisition into labeled storage. Scoring segmentation alone misses joint-prediction failures. Passing the rectangle with an unreinitialized hidden state, selecting only fully exposed histories, or discarding square ambiguity also creates false success. The proper conceptual comparison includes retained-state replacement by the prior, identical return evidence, and full joint predictions; its evaluator conditions on public information rather than demanding hidden semantic identity.
+
+## 5. Complete symbolic costs
+
+The full state alphabet has
+
+\[
+S=\sum_{n=1}^{K}{G\choose n}2^n B_n,
+\]
+
+where \(B_n\) counts partitions. These are precisely colored occupied configurations with partitions; canonical model IDs add no physical states. Both geometry and grouping complexity are visible in this expression. No numerical size or feasible runtime was computed.
+
+| Lifecycle component | Resources to count |
+| --- | --- |
+| Perception and scaffold | A scan reads \(O(G)\) mask sites; fixed feature encoding, body calibration, clamp control and physical acquisition cost apply to every arm. Model/state enumeration, canonicalization and symmetry checks require at least visiting \(S\) states; representing their coordinates, features and partitions costs \(O(SK(\log G+\log K))\) bits. A naive constructor adds its canonicalization/lookup work. |
+| Recurrent installation | \(H\) plastic model weights; \(S\) fanout/pooling associations and state indices. Let \(A\) count legal command descriptions: tabulated sparse transitions require \(O(AS)\) successor/report entries, each including \(\log S\)-bit addressing. Naive transition preparation checks up to \(K^2\) pad collisions per state/command. Generating these connections instead substitutes explicit computation. |
+| Acquisition and retention | Per scan/step: \(O(S(G+K^2))\) conservative work with generated transitions, or \(O(SG)\) plus sparse transition work when tabulated. Pooling/writing costs \(O(S+H)\). Persistent learned weights cost \(O(Hb)\) bits; fixed dictionaries/connections remain additional persistent storage. Live filtering requires \(O(Sb)\) bits per copy, plus observation, normalizer and event/provenance buffers. No offline fitting or replay archive is used by this circuit. |
+| Cold/query | Initialization costs \(O(S)\); observation conditioning adds the scan work above. A length-\(q\) joint query visits common alternatives and their trajectories, conservatively \(O(qS(G+K^2))\), plus output aggregation/addressing. Exact normalization uses charged multiword arithmetic, not unit-cost infinite precision. Multiple rollout copies multiply live storage. |
+| Explicit control | Count retained templates, factors, hypothesis weights, indices, provenance and caches. Worst-case enumeration can reach the same \(S\); actual supported-state count may be far smaller. Cold regeneration/search costs belong in its comparison. Neither factorization nor exactness guarantees cheap inference. |
+| Ordinary recurrent control | \(P\) slow/adapter parameters plus optimizer; hidden width \(d\); retained \(T\)-event buffer including masks, coordinates, actions and provenance; training exposure and gradients. Dense training costs scale with parameter work per step times all training/replay steps, with \(O(Td)\) unrolled activations. Cold replay costs \(T\) cell/decoder steps before queries. Joint autoregressive decoding and any retained geometric operators are additional. |
+
+These are symbolic inventories, not measured rankings. Physical exposure is two acquisition actions here; training the GRU is extra exposure/resources and cannot be called matched merely because its deployment sees the same contacts.
+
+## 6. Primary precedents, disposition and custody
+
+Only two additional primary works were consulted. [RISeg, arXiv:2403.01731v1](https://arxiv.org/html/2403.01731v1), §§III–V, uses RGB-D segmentation masks, MSMFormer-guided actions and RAFT-based tracking; spatial-twist agreement supports mask correction. Its algorithm retains corrected masks across interactions. This verifies a relevant interaction/grouping precedent while exposing scaffolding that cannot count as unsupplied grouping here. Its conditional common-motion argument does not identify separate rigidly coupled bodies.
+
+[Invariant Slot Attention, ICML 2023/PMLR 202](https://proceedings.mlr.press/v202/biza23a/biza23a.pdf), §§3–4 and Appendix B/C, uses attention-derived slot position/scale, relative positional encoding, and GRU slot updates; rotation uses a weighted-PCA heuristic. These methods support concrete slot-centric frame inference. The checked image reconstruction and segmentation service does not establish this proposal's retained experiential inventory or calibrated joint alternatives after reset. Neither paper is claimed to implement the construction above. Methods were accessed directly through arXiv HTML and the PMLR PDF; no implementation audit or new source performance claim was made.
+
+**One architectural recommendation:** retain sparse explicit joint rigid-assembly memory as the design reference and reject the enumerated neuronal realization as a proposed practical substrate. Its acquired-organization and cold-prediction account survives, but no computational benefit compensates for its installed exhaustive dictionary. This is a scoped design rejection, not proof that recurrent compression is impossible.
+
+A minimal future discriminating concept, if separately selected, is a paired acquisition/reset/return comparison using identical public rectangle and square contacts: can a declared compressed persistent recurrent representation preserve both the history-dependent motion forecast and the square's anti-correlated alternatives against the exact reference? Include novel pose/action compositions and count all retained scaffolding. Failure isolates compression/learning; equality supports functionality without a recurrence advantage. This is not a protocol, sample-size claim, implementation request or numerical allocation.
+
+The full goal still lacks demonstrated efficient learned neural organization, general uncertain reconciliation, independently acquired column coordination, broader frame acquisition and practical robotic benefit. The present apparatus learns useful interaction-conditioned grouping but supplies its motor policy and physics; it does not demonstrate play or general embodied development.
+
+**Custody/independence.** Before analysis, all 12 inputs in [SOURCE.json](SOURCE.json) matched their recorded SHA-256 values at frozen commit `d283941c02357b491c89ec719ee11f8f60c5386a`. SOURCE SHA-256 was `425c8069fd007fa3b79b216ccc9524ae78b332ba185001c9cdbb6451481e1884`; its `7734a47` field denotes the antecedent source baseline. Common factual inputs were that index, the ticket and the two discovery leads, including the coordinator's version/access cautions. I read no new Proposal A or coordinator synthesis, communicated with no peer, and made no reciprocal revision. Only this repository artifact was authored; unrelated worktree changes were preserved. Reading, hand derivation, documentary writing and standard-library custody checks only: no Qwen, scientific imports, generated data/numerical examples, simulation, fitting, forecasting/scoring execution, profiling, pytest, implementation or commit. Authoring/model resources were not instrumented. The contribution is a concrete acquisition-to-retention construction and an exact-control boundary, not empirical validation or reviewer agreement as replication.

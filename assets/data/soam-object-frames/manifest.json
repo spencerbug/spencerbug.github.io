@@ -1,0 +1,35 @@
+{
+  "publication_date": "2026-12-02",
+  "scope": "Paper constructions and completed conditional evidence account; no new scientific execution",
+  "source_commit": "dc8ffb45a7dc1a47f1c10b77b06f4c7c065b2718",
+  "contract_commit": "d283941c02357b491c89ec719ee11f8f60c5386a",
+  "proposal_commit": "c438f6e4ab80e53e024accf49ccd4b658321486b",
+  "files": [
+    {
+      "source_path": "reports/object-frame-acquisition/PROPOSAL_A.md",
+      "published_file": "proposal-a.txt",
+      "sha256": "106f542ca9fc406e8359ac01244c41052f40255951d35a20ed29f593408048dd"
+    },
+    {
+      "source_path": "reports/object-frame-acquisition/PROPOSAL_B.md",
+      "published_file": "proposal-b.txt",
+      "sha256": "5008e77bec798ac24d23ced1af26cfe2b325ed34e180561eaf370c0209436e10"
+    },
+    {
+      "source_path": "reports/object-frame-acquisition/JUDGMENT.md",
+      "published_file": "judgment.txt",
+      "sha256": "d1d2bcc7c41b0838e4f7bf504c3ac28a0ea0fd3921b0a4cf85e77ad1a1e6d201"
+    },
+    {
+      "source_path": "reports/object-frame-acquisition/NEXT_BRIEF.md",
+      "published_file": "completion-brief.txt",
+      "sha256": "c08bea697fd929ed01d9a83e65711b768ccbdd3c15cac9ec3d1d95456a31daed"
+    },
+    {
+      "source_path": "reports/RECURRENT_REFERENCE_FRAME_INVESTIGATION.md",
+      "published_file": "investigation.txt",
+      "sha256": "418652803cc68e0b5b57afd7c212919565c8d784df981f2f99a5f08707713597"
+    }
+  ],
+  "figures": "Hand-authored illustrations of locked logical witnesses; no model or simulation runs."
+}

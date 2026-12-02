@@ -8,6 +8,10 @@ description: "Studies A–F, with B2 between B and C: recurrent gates, sensory c
 <link rel="stylesheet" href="{{ '/assets/soam-e1-results.css' | relative_url }}">
 {% include soam-studies-nav.html %}
 
+## December 2 reference-frame investigation
+
+[Learning Object Structure Through Interaction]({{ '/blog/soam-learned-object-frames/' | relative_url }}) and its [evidence report]({{ '/research/soam-learned-object-frames/' | relative_url }}) complete the conditional investigation of acquired memory, action transport, persistent reconciliation, column coordination and frame transformations. The final paper constructions retain learned grouping and coherent predictions after an activity reset; explicit controls reproduce their service. Explicit or hybrid joint memory remains the practical design reference. Cross-domain reuse is a future question, with no new experimental allocation selected. The November 30 screen's subsequent paper evaluation review closed that workload for architecture selection.
+
 ## November 30 spatial-memory screen
 
 [Predicting Paths, Preserving Uncertainty]({{ '/blog/soam-spatial-memory-and-uncertainty/' | relative_url }}) and its [evidence report]({{ '/research/soam-spatial-memory-and-uncertainty/' | relative_url }}) compare cheap and joint geometric acquisition with structured and ordinary recurrent encoders. The nominated cheap model passes whole-path risk but precisely misses an ambiguity-event criterion against a more informed oracle. Neural forecast quality and global assay precision remain unresolved. No deployment or training-payback claim is certified; the next proposed step is a paper-only information and precision preflight. This is a separate task, not another execution of the repaired writer or the earlier E0 stationary-memory study.
