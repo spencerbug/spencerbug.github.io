@@ -16,36 +16,92 @@ That is a useful foundation for the practical robotics direction. The same inves
 
 ## What experience contributes beyond the current view
 
-Imagine four identical contact pads arranged at the corners of a rectangle. The horizontal spacing is one unit; the vertical spacing is two. The pads may be connected into pairs by invisible rigid links. Looking at their positions does not reveal those links.
+### What exists in the environment
 
-In one earlier interaction history, moving a lower pad moves the whole lower pair. Another action moves the upper pair. Those observations establish two objects, each with two pads one unit apart.
+The example takes place in a deliberately small **two-dimensional workspace with 9 × 9 possible pad locations**. Both coordinates run from −4 to +4, measured relative to a calibrated robot body. Think of a square board viewed from above. The board is the whole modeled spatial environment: there is no modeled room beyond it, furniture, textured background or stream of unrelated data. Its boundary is a limit on allowed pad locations, not a simulated wall surface.
 
-In a different history, the left pair moves together and then the right pair moves together. Those observations establish two objects whose pads are two units apart. The robot discovers the moved subsets from before-and-after scans; it receives no object-membership labels.
+The particular scene has **four detectable pads and 77 empty locations**. The wider task permits one to six pads. Each pad carries a fixed feature category, called **α** or **β**; these are just two distinguishable sensor readings, such as two idealized contact types. All four pads here have the same category, α. The sensor does not receive a unique pad ID.
 
-Now clear all temporary activity and independently rearrange the objects. Show both memories the **same original rectangle**, then issue the same action: grasp the lower-left pad and move it down one unit.
+Some pads belong to the same rigid component. In this toy world, an object is represented only by its pad locations, feature categories and the hidden constraint that those pads move together. There is no modeled solid surface between them. A line connecting two pads in a later drawing depicts that rigidity or an inferred grouping; it is not a visible sensor feature or a neural connection. **The dots are locations of features in the world, not neurons whose positions are being changed.**
 
-The first memory predicts that the lower-right pad will move too. The second predicts that the upper-left pad will move. The current contact pattern and action are identical. **The difference comes from the retained object structures acquired earlier.**
+### What moving an object changes
+
+A scan reports **empty, α or β at each inspected location**. A full scan can be laid out as a 9 × 9 matrix, with rows and columns corresponding to spatial coordinates. Equivalently, those entries could be flattened into a vector, or the occupied coordinates listed together with the inspected region. Those are ways to encode the same observation; this paper construction does not fix a particular software array layout. A partial scan also needs a mask saying which locations were inspected: **unobserved is different from observed empty**.
+
+**In the illustrated examples, each scan sees the entire environment at once.** The learner receives exact before-and-after spatial snapshots, not continuous video or a report identifying which pads moved. Their current locations are fully visible; **which pads are connected remains hidden**. Comparing snapshots with the measured action and the supplied rigid-motion rule provides evidence about that grouping.
+
+The broader observation law chooses each scan's inspected locations uniformly from all subsets of the workspace, independently of the hidden scene. Such a subset can be scattered; it is not necessarily a contiguous flashlight beam or sensory patch. The complete scans used here are selected logical examples, not typical scans or evidence of reliable learning across that broader population. **These examples do not demonstrate discovering an object by exploring successive local patches.** That capability would require a separately specified study and new evidence.
+
+The two panels below show full scans before and after moving the lower horizontal pair down one unit. They display the entire workspace. Each square represents one possible pad location, **α means the location contains a pad, and · means it was inspected and found empty**. A dot for an empty entry is different from the filled circles used for pads in the later geometry drawings.
 
 <div class="rf-grid">
   <figure class="rf-figure">
-    <img src="{{ '/assets/figures/soam-object-frames/unit-pairs.svg' | relative_url }}" alt="After learning two unit-length pairs, the identical rectangle implies horizontal pairing. Moving the lower-left pad down moves the lower-right pad too." width="320" height="440">
-    <figcaption>Memory from history A: two unit-length pairs. Dashed links show the inferred grouping, not a sensed connector.</figcaption>
+    <img src="{{ '/assets/figures/soam-object-frames/contact-scene.svg' | relative_url }}" alt="Complete 9 by 9 sensor matrix before movement. Coordinates on each axis range from minus 4 to plus 4. Alpha appears at (0,0), (1,0), (0,2), and (1,2); the other 77 entries are observed empty." width="400" height="490">
+    <figcaption><strong>Before:</strong> four identical α readings form a rectangle one unit across and two units high. The other entries are measured empty space. The matrix contains no connection labels.</figcaption>
   </figure>
   <figure class="rf-figure">
-    <img src="{{ '/assets/figures/soam-object-frames/long-pairs.svg' | relative_url }}" alt="After learning two length-two pairs, the same rectangle implies vertical pairing. Moving the lower-left pad down moves the upper-left pad too." width="320" height="440">
-    <figcaption>Memory from history B: two length-two pairs. The same action has a different predicted effect.</figcaption>
+    <img src="{{ '/assets/figures/soam-object-frames/contact-scene-after.svg' | relative_url }}" alt="Complete sensor matrix after the lower horizontal pair moves down. Locations (0,0) and (1,0) change from alpha to empty; (0,-1) and (1,-1) change from empty to alpha. The upper two alpha readings and all other locations stay unchanged." width="400" height="490">
+    <figcaption><strong>After, for the horizontal-pair case:</strong> the lower two pads are one row lower. Outlined cells mark the four changed readings. Each pad still has feature α; its location has changed.</figcaption>
   </figure>
 </div>
 
-These are diagrams of a hand-checked logical example, not output from a trained robot or a simulation. The construction assumes exact measured contact geometry, rigid components and an ideal grasp that moves only the attached component. The example uses complete scans; the wider finite observation law allows partial scans and leaves unobserved structure uncertain. It establishes a possible acquisition-and-retention mechanism, not an average success rate.
+For example, the reading at **(0,0)** changes from **α to empty**, while **(0,−1)** changes from **empty to α**. The other moving pad produces the same changes at x = 1. Only four matrix entries change; there are still four pads. No feature value turns into a different feature, and no neuron moves across a network. The old and new spatial readings give the learner evidence about which pads moved together. Empty readings matter: they show where pads disappeared and rule out additional detectable pads in this full scan.
+
+“Down” means decreasing the spatial y coordinate by one grid unit, not falling under gravity. The later geometry diagrams **zoom in on the central part of this same workspace** and draw pads as filled circles. Their cropped edges are not the environment boundary.
+
+**What an action does.** The robot grasps a pad at a currently observed coordinate and commands a one-cell move. The supplied ideal grasp moves the entire rigid piece attached to that pad; every other piece stays still. The robot knows whether the grasp and move succeeded, but must infer which other pads moved by comparing scans. The illustrated moves all succeed. In the full task, a move that would put pads outside the workspace or on another piece's pads fails without moving anything. Invisible connections have no collision effect, and the model excludes incidental pushing or dragging of other pieces.
+
+### What experience adds to those readings
+
+**1. Learn from two actions and their scans.** Compare two possible histories, starting from the same scan. In history A the hidden connections join the horizontal pairs; in history B they join the vertical pairs. Those connections are facts about the environment that the learner must discover. The first command is identical in both histories: grasp the lower-left pad and move down. Its different observed effects reveal different attached pieces. A second action reveals the remaining pair.
+
+In these drawings, **filled dots are pad positions after the action; hollow dashed circles mark the positions just vacated; arrows show displacement; an orange ring marks the grasp location before movement**. Within each history, grid coordinates and spacing stay fixed. These marks explain the comparison to the reader; they are not labels given to the learner.
+
+<div class="rf-grid">
+  <figure class="rf-figure">
+    <img src="{{ '/assets/figures/soam-object-frames/learn-unit-pairs.svg' | relative_url }}" alt="History A, observed learning steps. First, grasp (0,0) and move down: both lower pads move to y=-1. Then grasp (0,2) and move up: both upper pads move to y=3. The two rigid pairs each have a one-unit separation." width="360" height="640" loading="lazy">
+    <figcaption><strong>History A:</strong> moving the lower-left pad reveals the lower pair; moving the upper-left reveals the upper pair. Memory retains two pairs whose pads are one unit apart.</figcaption>
+  </figure>
+  <figure class="rf-figure">
+    <img src="{{ '/assets/figures/soam-object-frames/learn-long-pairs.svg' | relative_url }}" alt="History B, observed learning steps. First, grasp (0,0) and move down: the left pads move from y=0 and 2 to y=-1 and 1. Then grasp (1,0) and move down: the right pads also move to y=-1 and 1. The two rigid pairs each have a two-unit separation." width="360" height="640" loading="lazy">
+    <figcaption><strong>History B:</strong> the same first action reveals the left pair; moving the lower-right reveals the right pair. Memory retains two pairs whose pads are two units apart.</figcaption>
+  </figure>
+</div>
+
+In these particular moves, each displaced pad lands on a previously empty site, so complete before-and-after scans reveal the moved subsets without persistent pad identities.
+
+**2. Keep the learned structure, clear temporary activity.** The environment independently rearranges the same pieces while the learner's temporary neural activity is reset. The stored grouping and pad separations survive; the old pose estimates do not. Consider a return in which the new scan happens to show the **same original rectangle** in both histories. The diagram below starts from that return scan, not from the last learning position above.
+
+**3. Predict the same new action.** Again grasp the current lower-left pad and move down one unit. Memory A's one-unit pairs must lie horizontally to fit this rectangle, so it predicts that the lower-right pad moves too. Memory B's two-unit pairs must lie vertically, so it predicts that the upper-left pad moves. The after-action panels below are **predictions before seeing the result**, whereas the learning panels above show observations used to acquire memory.
+
+Dashed orange links now show the grouping inferred from memory. The sensor still sees only pad positions.
+
+<div class="rf-grid">
+  <figure class="rf-figure">
+    <img src="{{ '/assets/figures/soam-object-frames/unit-pairs.svg' | relative_url }}" alt="Return prediction using memory A. Before: the original rectangle, with inferred horizontal pairs. After moving the lower-left pad down: both lower pads are at y=-1; both upper pads stay at y=2. Outlines mark the old lower positions." width="360" height="540" loading="lazy">
+    <figcaption><strong>Memory A predicts:</strong> the lower pair moves down; the upper pair stays. Dashed orange links show inferred grouping, not sensed connectors.</figcaption>
+  </figure>
+  <figure class="rf-figure">
+    <img src="{{ '/assets/figures/soam-object-frames/long-pairs.svg' | relative_url }}" alt="Return prediction using memory B. Before: the identical rectangle, with inferred vertical pairs. After moving the lower-left pad down: the left pads are at y=-1 and 1; the right pads stay at y=0 and 2. Outlines mark the old left positions." width="360" height="540" loading="lazy">
+    <figcaption><strong>Memory B predicts:</strong> the left pair moves down; the right pair stays. Current contacts and the commanded action are identical to A's.</figcaption>
+  </figure>
+</div>
+
+**The prediction difference comes from retained experience.** The new scan tells each memory where pads are now; it does not reveal which pads belong together. Replacing the learned memory with the original prior removes the history-dependent difference.
+
+These are static illustrations of a [hand-checked logical example]({{ '/research/soam-learned-object-frames/#hand-checked-retention-and-ambiguity-witnesses' | relative_url }}), not output from a trained robot or a simulation. Exact geometry, rigidity and the ideal grasp are supplied assumptions. Here, an “object” means a rigid component that this action moves together, not a discovered semantic category. The selected histories use complete scans; the wider finite observation law allows partial scans and leaves unobserved structure uncertain. The example establishes a possible acquisition-and-retention mechanism, not an average success rate. Detecting these features in camera images, separating them from background clutter and navigating a room remain outside this example.
 
 ## What persists and what recurs
+
+There are three different representations here. The **environment** has pad positions and a hidden grouping. The **observation** contains measured feature readings and their spatial coordinates, as in the matrices above. The **memory** represents possible explanations of those readings and predictions about subsequent actions. Giving the observation a matrix or vector layout does not give it the hidden grouping.
 
 A reference frame expresses a feature's location relative to something: a sensor, a body or an object. Object-relative relationships can persist while an object's current pose changes. The mechanism must keep those two roles distinct.
 
 The two independent designs explored different ways to do this. One writes observed features and relative displacements into a bank of candidate relational graphs. Recurrent activity follows those relations to reconstruct an object's possible placement. Interaction removes groupings inconsistent with the evidence.
 
 The other installs a finite circuit covering all admitted object inventories and configurations. Its persistent weights learn how much evidence supports each inventory. Its evolving activity represents where those objects might currently be. Actions transport that activity; new measurements condition it. Summing over possible current placements writes the updated inventory probabilities into persistent memory.
+
+In that second construction, the activity is a vector with one entry for each **whole candidate inventory-and-placement combination**, not one entry for each visible pad or grid location. An action changes the probabilities assigned to candidate configurations; the circuit's units remain in place. The earlier pad diagrams illustrate the environment and its observations, not this much larger neural state vector. The first construction's internal relational graphs are another representation again.
 
 ```mermaid
 flowchart TD

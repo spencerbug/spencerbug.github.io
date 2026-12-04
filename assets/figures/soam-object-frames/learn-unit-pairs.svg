@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-labelledby="title desc">
+<title id="title">History A: observed learning actions</title><desc id="desc">Filled dots show the scan after each action. Hollow circles are vacated positions. Arrows show motion; the orange ring marks the grasp before movement. Both panels keep the same coordinate grid.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#b54d0b"/></marker></defs>
+<rect width="360" height="640" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#18334b">
+<text x="180" y="31" text-anchor="middle" font-size="22" font-weight="bold" fill="#18334b">History A · observed actions</text>
+<text x="180" y="66" text-anchor="middle" font-size="17" font-weight="normal" fill="#18334b">First: grasp lower-left, move down</text>
+<line x1="114" y1="122" x2="114" y2="266" stroke="#d6e0e8" stroke-width="1" />
+<line x1="150" y1="122" x2="150" y2="266" stroke="#d6e0e8" stroke-width="1" />
+<line x1="186" y1="122" x2="186" y2="266" stroke="#d6e0e8" stroke-width="1" />
+<line x1="222" y1="122" x2="222" y2="266" stroke="#d6e0e8" stroke-width="1" />
+<line x1="114" y1="266" x2="222" y2="266" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="272" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">-1</text>
+<line x1="114" y1="230" x2="222" y2="230" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="236" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">0</text>
+<line x1="114" y1="194" x2="222" y2="194" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="200" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">1</text>
+<line x1="114" y1="158" x2="222" y2="158" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="164" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">2</text>
+<line x1="114" y1="122" x2="222" y2="122" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="128" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">3</text>
+<text x="99" y="106" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">y</text>
+<text x="150" y="291" text-anchor="middle" font-size="16" font-weight="normal" fill="#65778a">0</text>
+<text x="186" y="291" text-anchor="middle" font-size="16" font-weight="normal" fill="#65778a">1</text>
+<text x="222" y="291" text-anchor="middle" font-size="16" font-weight="normal" fill="#65778a">x</text>
+<circle cx="150" cy="230" r="9" fill="#f8fafc" stroke="#65778a" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="168" y1="233" x2="168" y2="261" stroke="#b54d0b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<circle cx="186" cy="230" r="9" fill="#f8fafc" stroke="#65778a" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="204" y1="233" x2="204" y2="261" stroke="#b54d0b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<circle cx="150" cy="266" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="186" cy="266" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="150" cy="158" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="186" cy="158" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="150" cy="230" r="15" fill="none" stroke="#b54d0b" stroke-width="2.5"/>
+<text x="180" y="316" text-anchor="middle" font-size="18" font-weight="bold" fill="#18334b">Lower pair moves.</text>
+<line x1="24" y1="335" x2="336" y2="335" stroke="#d6e0e8" stroke-width="1" />
+<text x="180" y="365" text-anchor="middle" font-size="17" font-weight="normal" fill="#18334b">Then: grasp upper-left, move up</text>
+<line x1="114" y1="402" x2="114" y2="546" stroke="#d6e0e8" stroke-width="1" />
+<line x1="150" y1="402" x2="150" y2="546" stroke="#d6e0e8" stroke-width="1" />
+<line x1="186" y1="402" x2="186" y2="546" stroke="#d6e0e8" stroke-width="1" />
+<line x1="222" y1="402" x2="222" y2="546" stroke="#d6e0e8" stroke-width="1" />
+<line x1="114" y1="546" x2="222" y2="546" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="552" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">-1</text>
+<line x1="114" y1="510" x2="222" y2="510" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="516" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">0</text>
+<line x1="114" y1="474" x2="222" y2="474" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="480" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">1</text>
+<line x1="114" y1="438" x2="222" y2="438" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="444" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">2</text>
+<line x1="114" y1="402" x2="222" y2="402" stroke="#d6e0e8" stroke-width="1" />
+<text x="99" y="408" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">3</text>
+<text x="99" y="386" text-anchor="end" font-size="16" font-weight="normal" fill="#65778a">y</text>
+<text x="150" y="571" text-anchor="middle" font-size="16" font-weight="normal" fill="#65778a">0</text>
+<text x="186" y="571" text-anchor="middle" font-size="16" font-weight="normal" fill="#65778a">1</text>
+<text x="222" y="571" text-anchor="middle" font-size="16" font-weight="normal" fill="#65778a">x</text>
+<circle cx="150" cy="438" r="9" fill="#f8fafc" stroke="#65778a" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="168" y1="435" x2="168" y2="407" stroke="#b54d0b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<circle cx="186" cy="438" r="9" fill="#f8fafc" stroke="#65778a" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="204" y1="435" x2="204" y2="407" stroke="#b54d0b" stroke-width="2.3" marker-end="url(#arrow)"/>
+<circle cx="150" cy="546" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="186" cy="546" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="150" cy="402" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="186" cy="402" r="8" fill="#173d59" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="150" cy="438" r="15" fill="none" stroke="#b54d0b" stroke-width="2.5"/>
+<text x="180" y="595" text-anchor="middle" font-size="18" font-weight="bold" fill="#18334b">Upper pair moves.</text>
+<text x="180" y="622" text-anchor="middle" font-size="16" font-weight="normal" fill="#18334b">Other pair stays in place.</text>
+</g></svg>

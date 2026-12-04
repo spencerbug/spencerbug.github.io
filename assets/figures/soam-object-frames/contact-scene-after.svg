@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 490" role="img" aria-labelledby="title desc">
+<title id="title">Full workspace sensor matrix: after moving the lower pair</title>
+<desc id="desc">All 81 spatial sites from minus four to plus four on each axis are inspected. Alpha means a pad with that fixed feature; a middle dot means observed empty. No object membership or persistent pad identity is supplied. Orange outlines, when present, identify readings changed by the action.</desc>
+<rect width="400" height="490" rx="12" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#18334b">
+<text x="200" y="32" font-size="21" font-weight="bold" fill="#18334b">After moving the lower pair</text>
+<text x="200" y="61" font-size="18" font-weight="normal" fill="#18334b">Full scan · all 81 locations</text>
+<text x="48" y="99" font-size="17" font-weight="normal" fill="#18334b">y</text>
+<text x="48" y="136" font-size="16" font-weight="normal" fill="#18334b">4</text>
+<rect x="70" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="205" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="235" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="115" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="136" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="166" font-size="16" font-weight="normal" fill="#18334b">3</text>
+<rect x="70" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="205" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="235" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="145" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="166" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="196" font-size="16" font-weight="normal" fill="#18334b">2</text>
+<rect x="70" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="175" width="30" height="30" fill="#d8e8f4" stroke="#c7d3df"/>
+<text x="205" y="196" font-size="21" font-weight="bold" fill="#173d59">α</text>
+<rect x="220" y="175" width="30" height="30" fill="#d8e8f4" stroke="#c7d3df"/>
+<text x="235" y="196" font-size="21" font-weight="bold" fill="#173d59">α</text>
+<rect x="250" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="175" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="196" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="226" font-size="16" font-weight="normal" fill="#18334b">1</text>
+<rect x="70" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="205" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="235" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="205" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="226" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="256" font-size="16" font-weight="normal" fill="#18334b">0</text>
+<rect x="70" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<rect x="192" y="237" width="26" height="26" fill="none" stroke="#b54d0b" stroke-width="2"/>
+<text x="205" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<rect x="222" y="237" width="26" height="26" fill="none" stroke="#b54d0b" stroke-width="2"/>
+<text x="235" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="235" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="256" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="286" font-size="16" font-weight="normal" fill="#18334b">-1</text>
+<rect x="70" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="265" width="30" height="30" fill="#d8e8f4" stroke="#c7d3df"/>
+<rect x="192" y="267" width="26" height="26" fill="none" stroke="#b54d0b" stroke-width="2"/>
+<text x="205" y="286" font-size="21" font-weight="bold" fill="#173d59">α</text>
+<rect x="220" y="265" width="30" height="30" fill="#d8e8f4" stroke="#c7d3df"/>
+<rect x="222" y="267" width="26" height="26" fill="none" stroke="#b54d0b" stroke-width="2"/>
+<text x="235" y="286" font-size="21" font-weight="bold" fill="#173d59">α</text>
+<rect x="250" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="265" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="286" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="316" font-size="16" font-weight="normal" fill="#18334b">-2</text>
+<rect x="70" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="205" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="235" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="295" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="316" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="346" font-size="16" font-weight="normal" fill="#18334b">-3</text>
+<rect x="70" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="205" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="235" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="325" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="346" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<text x="48" y="376" font-size="16" font-weight="normal" fill="#18334b">-4</text>
+<rect x="70" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="85" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="100" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="115" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="130" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="145" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="160" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="175" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="190" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="205" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="220" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="235" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="250" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="265" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="280" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="295" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="310" y="355" width="30" height="30" fill="#ffffff" stroke="#c7d3df"/>
+<text x="325" y="376" font-size="21" font-weight="normal" fill="#65778a">·</text>
+<rect x="70" y="115" width="270" height="270" fill="none" stroke="#173d59" stroke-width="2"/>
+<text x="85" y="410" font-size="16" font-weight="normal" fill="#18334b">-4</text>
+<text x="115" y="410" font-size="16" font-weight="normal" fill="#18334b">-3</text>
+<text x="145" y="410" font-size="16" font-weight="normal" fill="#18334b">-2</text>
+<text x="175" y="410" font-size="16" font-weight="normal" fill="#18334b">-1</text>
+<text x="205" y="410" font-size="16" font-weight="normal" fill="#18334b">0</text>
+<text x="235" y="410" font-size="16" font-weight="normal" fill="#18334b">1</text>
+<text x="265" y="410" font-size="16" font-weight="normal" fill="#18334b">2</text>
+<text x="295" y="410" font-size="16" font-weight="normal" fill="#18334b">3</text>
+<text x="325" y="410" font-size="16" font-weight="normal" fill="#18334b">4</text>
+<text x="360" y="410" font-size="17" font-weight="normal" fill="#18334b">x</text>
+<text x="200" y="447" font-size="17" font-weight="normal" fill="#18334b">α = pad feature    · = observed empty</text>
+<text x="200" y="474" font-size="16" font-weight="normal" fill="#18334b">Each square is a location, not a neuron.</text>
+</g></svg>
