@@ -3,14 +3,16 @@ layout: post
 title: "Learning Object Structure Through Interaction"
 date: 2026-12-02 08:00:00 -0600
 permalink: /blog/soam-learned-object-frames/
-description: "A completed reference-frame investigation shows how interaction can teach persistent object structure and preserve ambiguous predictions. Recurrent constructions work under explicit conditions; their practical advantage remains a question for broader reuse."
+description: "A paper-only study explains how interaction can teach retained object grouping and coherent predictions. Concrete sensor inputs, live activity and synaptic memory are distinguished; no benchmark advantage is established."
 ---
 
 <link rel="stylesheet" href="{{ '/assets/soam-object-frames.css' | relative_url }}">
 
 A robot needs to learn which features belong together and how actions change them, then retain that knowledge after its temporary activity disappears.
 
-Our reference-frame investigation gives a conditional mathematical example: recurrent memory can acquire object grouping, retain it, and predict different outcomes from identical current observations. It also preserves alternatives when the evidence is ambiguous. Explicit probabilistic memory reproduces these predictions, so the reviewed neural implementations do not yet justify their cost. The [companion report]({{ '/research/soam-learned-object-frames/' | relative_url }}) records the constructions, assumptions and evidence.
+Our reference-frame investigation gives a conditional mathematical example: recurrent memory can acquire object grouping, retain it, and predict different outcomes from identical current observations. It also preserves alternatives when the evidence is ambiguous. Explicit probabilistic memory reproduces these predictions, so the reviewed neural constructions do not yet justify their additional structure. The [companion report]({{ '/research/soam-learned-object-frames/' | relative_url }}) records the constructions, assumptions and evidence.
+
+**Evidence status:** this is a paper-only construction and review, not a benchmarked implementation. Its results are conditional mathematical findings. No training runs, simulations, robot trials or performance timings were conducted for this object-grouping study.
 
 ## What experience contributes beyond the current view
 
@@ -24,7 +26,7 @@ Here there are **four detectable pads and 77 empty locations**; the wider task p
 
 A scan reports **empty, α or β at each inspected coordinate**, plus a mask identifying inspected locations. Unobserved and observed-empty are different. A full scan can be displayed as a 9 × 9 matrix or flattened into a vector; that layout does not supply object membership.
 
-**Every illustrated scan sees the entire board at once.** The learner receives exact snapshots before and after an action, not video or a list of moved pads. Locations are visible; connections are hidden. The broader law samples uniformly from all subsets of locations, independently of the scene. These scattered masks need not form a flashlight-like patch. The selected full-scan examples establish possibility, not typical performance or discovery through successive local patches.
+**The rectangle and square examples use full-board scans.** The learner receives exact snapshots before and after an action, not video or a list of moved pads. Locations are visible; connections are hidden. The broader law samples uniformly from all subsets of locations, independently of the scene. These scattered masks need not form a flashlight-like patch. The selected full-scan examples establish possibility, not typical performance or discovery through successive local patches.
 
 Below, α means a pad is present and · means observed empty. Moving the lower horizontal pair changes their locations, not their feature category.
 
@@ -83,34 +85,72 @@ This is a [hand-checked mathematical example]({{ '/research/soam-learned-object-
 
 ## What persists and what recurs
 
-A reference frame describes features relative to a sensor, body or object. Here, memory retains object-relative structure while recurrent activity tracks possible current placements. The rectangle example uses the reviewed **probability-circuit construction**, whose functional blocks are shown below.
+A reference frame describes features relative to a sensor, body or object. This section explains **Design B, the reviewed probability circuit used for the rectangle example**. It is a mathematical construction, not a newly adopted production architecture. The practical design reference remains explicit/hybrid joint memory; the broader recurrent architecture is still a research question.
 
 ### From sensor input to a prediction
 
-**The circuit predicts action consequences; a supplied policy chooses actions.** The diagram separates that execution loop from the prediction output. Encoding, transition wiring and decoding are fixed rules in this construction, rather than learned dense projections.
+#### 1. Read the sensor and its mask
+
+The mask comes from the task's supplied sensing rule: for each scan, it randomly chooses which board locations to inspect, independently of the objects. It is not an object-segmentation mask or learned attention. Think of a separate 9 × 9 array with **1 = inspected** and **0 = not inspected**. Full scans set every entry to 1.
+
+For example, three entries from a possible partial scan could be:
+
+| Coordinate | Mask bit | Sensor reading |
+| --- | --- | --- |
+| (0,0) | 1 | α: a pad was detected |
+| (0,1) | 1 | Empty: no pad was detected |
+| (1,0) | 0 | Unobserved: no reading supplied |
+
+A program could encode empty as 0, α as 1 and β as 2 in a **different array**. That would be a feature-code convention, not the mask or a specified implementation detail. An uninspected location cannot be treated as measured empty.
+
+#### 2. Compare readings with possible whole scenes
+
+A *candidate* is one possible explanation of the entire board, including the connections the sensor cannot see. It contains:
+
+- An **object inventory**: what rigid pieces could exist, including their pad features and relative geometry. For example, two pieces, each with two α pads one unit apart. This describes their shapes, without fixing where they are now.
+- A **placement**: where those pieces currently sit and how they are oriented. One possible placement puts a pair at (0,0) and (1,0), and the other at (0,2) and (1,2).
+
+Together these specify a feature reading at every coordinate; all sites without a pad are empty. A different candidate could place two longer pieces vertically at the same four occupied coordinates. **The two candidates predict the same current sensor matrix but different hidden connections and action consequences.** They are examples from a supplied catalogue of all admitted candidates, not the only two possibilities.
+
+One circuit unit is assigned to each whole-scene candidate. Its activity is the probability assigned to that explanation—not a coordinate or an empty/pad value. The input mapping is a fixed comparison: check each candidate against the readings at inspected sites. Give it a multiplier of 1 if every reading agrees, or 0 if any disagree; ignore uninspected sites. Multiply its existing probability by that result and normalize the surviving probabilities. If none survive, report an inconsistency with the model family. No learned image encoder or hidden object label supplies the answer.
+
+**Action input.** A command `(p, u)` means grasp at observed coordinate `p`, then apply move `u`. The supplied policy samples an occupied coordinate and a unit translation, quarter-turn or hold; with no visible pad it holds. Reaching the pad is part of the ideal apparatus. Fixed transition connections move each candidate's own hypothesized component. The actual execution report supplies engagement, success and measured motion, not the identity of other moved pads.
+
+#### 3. Maintain live activity and learned weights
+
+The reviewed design distinguishes temporary activity from persistent synaptic memory:
+
+| Part of Design B | What it holds | After activity reset |
+| --- | --- | --- |
+| Live activity **r** | Probabilities of complete scenes: inventory **and current placement** | Cleared and initialized again |
+| Learned synaptic weights **w** | Probabilities of object inventories, summed over possible placements | Retained |
+| Fixed circuit structure | The candidate catalogue, geometry, input comparisons, action connections and output mapping | Retained; supplied rather than learned |
+
+These are not two independently learned world models. The fixed catalogue is substantial additional storage: its shapes are pre-enumerated, and experience changes which ones are supported. A small event counter also survives reset to prevent counting the same observation twice.
+
+After a real action, advance **r**, reject hypotheses inconsistent with the execution report and new scan, and normalize. To write **w**, add the probabilities of all placements belonging to the same inventory. During continued interaction, keep updating **r**; do not restart it from **w** and count the same evidence twice. After reset, **w** initializes fresh placement hypotheses. Retaining only inventory probabilities suffices here because the environment independently rearranges the pieces; discarding old poses in an unchanged scene could lose evidence.
+
+**4–5. Decode a forecast.** Copy **r**, apply a proposed action without a future scan, and add candidate probabilities according to the joint readings and execution outcomes they predict. The output is a distribution over possible observations and success/failure reports. Imagined copies cannot update **w**. The [report gives the exact update and readout equations]({{ '/research/soam-learned-object-frames/#the-concrete-probability-circuit-mechanism' | relative_url }}).
+
+The block diagram puts those operations together. **The supplied policy chooses actions; the circuit predicts their consequences.** The input comparisons, transition wiring and decoder are fixed in this construction.
 
 ```mermaid
 flowchart TD
-    accTitle: Sensor input, recurrent prediction, and the environment loop
-    accDescr: The environment supplies readings and execution reports through fixed encoding to a recurrent state. A supplied policy chooses a grasp coordinate and move, sends the action to the circuit and executes it in the environment. A decoder reads forecasts from a disposable state copy. Forecast output does not select actions in this study.
-    E["1. Environment<br/>Board and ideal grasper"] -->|"measured data"| I["2. Fixed input encoding<br/>Readings + mask<br/>Execution report"]
-    I -->|"real evidence"| R["3. Recurrent block<br/>Live state r + stored memory w"]
+    accTitle: Sensor readings, live hypotheses, retained synaptic memory, and prediction
+    accDescr: A supplied sensing rule provides a mask and readings. Fixed input comparisons condition live whole-scene probabilities. Real evidence updates retained inventory weights by pooling over placements; those weights initialize live activity after reset. The supplied policy executes actions in the environment. Forecasts use a copy and cannot write memory.
+    E["1. Environment and sensor<br/>Readings + supplied scan mask"] --> I["2. Fixed input comparisons<br/>Does each candidate match?"]
+    I -->|"real evidence"| R["3. Live activity r<br/>Probabilities of whole scenes"]
     R -->|"previous activity"| R
+    R -->|"pool placements; real data only"| W["Stored synaptic weights w<br/>Probabilities of object inventories"]
+    W -.->|"initialize after reset"| R
     E -->|"observed contacts"| P["Supplied policy<br/>Choose coordinate + move"]
-    P -->|"candidate or executed command"| A["Fixed action mapping<br/>Select transition connections"]
+    P --> A["Fixed action mapping<br/>Select transition connections"]
     A --> R
     P -->|"execute command"| E
+    E -->|"execution report"| R
     R -->|"forecast on a copy; no write"| D["4. Fixed joint decoder<br/>Group predicted outcomes"]
     D --> O["5. Prediction output<br/>Next readings + execution outcome"]
 ```
-
-**1–2. Read and encode.** The input is the measured board and inspection mask. Each circuit unit represents a complete candidate object inventory and placement—not one board cell. A fixed gate keeps a candidate if its predicted readings agree with every inspected location and rejects it otherwise. This is an explicit symbolic-to-circuit mapping; the study does not train an encoder to discover features from raw images.
-
-**Action input.** A command is a pair `(p, u)`: grasp at observed coordinate `p`, then apply move `u`. The supplied policy samples an observed occupied coordinate and a unit translation, quarter-turn or hold; with no visible pad it holds. Moving the grasper into position is part of the ideal apparatus, not a learned reaching trajectory. The command selects fixed recurrent connections: each candidate moves its own hypothesized attached component. The actual execution report supplies engagement, success and measured motion, never the identity of the other moved pads.
-
-**3. Update recurrent state and memory.** For a real action, advance the previous hypothesis weights through those connections, retain hypotheses consistent with the execution report and new scan, then normalize. After new real evidence, pool over possible placements to update persistent weights for the object inventories. Thus experience learns which structures are supported; geometry, mechanics and the exhaustive candidate catalogue are supplied. Cold initialization uses the stored inventory weights. These suffice because the return placement is drawn independently of the old one; discarding pose information in an unchanged scene could lose evidence.
-
-**4–5. Decode a forecast.** Copy the current state and apply a proposed action using the same transition rules, without a future scan. Sum candidate weights according to the joint readings and execution outcomes they predict. The output is a distribution over possible next observations and success/failure reports—not necessarily one certain next board. Forecasts cannot write persistent memory. The [report gives the update and readout equations]({{ '/research/soam-learned-object-frames/#the-concrete-probability-circuit-mechanism' | relative_url }}).
 
 ### Where an affordance readout would fit
 
@@ -143,6 +183,19 @@ Giving each pad an independent 50 percent chance of staying would assign probabi
 
 That requirement matters beyond a toy geometry. If a robot is uncertain whether a visible handle belongs to one object or another, its predictions about movement, contact and obstruction must remain consistent with that uncertainty.
 
+## What the study established
+
+**There are no benchmark measurements for these two object-grouping constructions.** SOAM-159 defined the mechanisms, derived their updates and costs, and hand-checked the examples. Review accepted the conditional mathematical results and rejected both enumerated designs as preferred practical neural implementations.
+
+| Question | Result of the paper study |
+| --- | --- |
+| Can acquired grouping survive activity reset? | In the rectangle example, the two learned inventories produce different warranted forecasts from the same return scan and action. |
+| Can ambiguity remain coherent? | In the square example, two complete alternatives each have probability ½ under the stated prior; the incompatible joint outcomes have probability 0. |
+| Does recurrence provide a demonstrated advantage here? | Explicit joint-memory constructions reproduce the predictions. No practical neural advantage was established. |
+| What accuracy, capacity or speed was measured? | None for these designs: no population success rate, measured scaling curve, latency, training-cost or energy benchmark. |
+
+The probabilities above are derived from the finite model and prior, not measured success percentages. The [locked proposals and review]({{ '/research/soam-learned-object-frames/#reviewed-evidence-and-provenance' | relative_url }}) document the result. [Earlier empirical studies]({{ '/research/soam-learned-object-frames/#empirical-results-remain-unchanged' | relative_url }}) have their own measurements; those are not benchmarks of this construction.
+
 ## How this fits the larger investigation
 
 The research account covers five operations: acquiring reference-frame memory, transporting state through actions, reconciling memory after loop closure, coordinating hypotheses across columns, and transforming between frames.
@@ -159,16 +212,16 @@ The five operations have not been assembled into one learned robotic system. Com
 
 Explicit memory computes the same joint predictions: direct graph traversal replaces the first design's propagation, and sparse probabilistic filtering replaces the second design's expanded circuit.
 
-Neither neural implementation demonstrates a benefit that compensates for its additional structure. Explicit or hybrid joint memory therefore remains the practical reference.
+Neither reviewed neural construction demonstrates a benefit that compensates for its additional structure. Explicit or hybrid joint memory therefore remains the practical reference.
 
 A compact neural representation could still improve acquisition, inference, robustness or reuse. Comparisons must count training, installed structure, live hypotheses, replay, decoding, numerical precision and communication—not only learned weights.
 
 ## The next question is reuse across domains
 
-My next interest is whether a common substrate can reuse experience across touch, vision, prediction, navigation and action selection without separate stores relearning the same structure.
+This is a **future research question**, not a completed cross-domain experiment. My next interest is whether a common substrate can reuse experience across touch, vision, prediction, navigation and action selection without separate stores relearning the same structure.
 
 Sharing might reduce the cost of maintaining and coordinating these capabilities; it could also cause interference or duplicate evidence. Broader functionality alone would not establish an advantage.
 
-A competent explicit or hybrid system must receive the same opportunity to share. The question is whether recurrence preserves coherent uncertainty and reliable behavior while reducing total learning, storage, computation or communication costs. The experimental design and allocation remain unset.
+A competent explicit or hybrid system must receive the same opportunity to share. The question is whether recurrence preserves coherent uncertainty and reliable behavior while reducing total learning, storage, computation or communication costs. A measured comparison would need a separate protocol and allocation, with accuracy, retention, interference and total-cost benchmarks across declared memory loads. Neither that experiment nor cross-domain transfer has been demonstrated here.
 
 *[Read the evidence report and reviewed constructions]({{ '/research/soam-learned-object-frames/' | relative_url }}).*
