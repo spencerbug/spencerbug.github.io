@@ -9,6 +9,8 @@ Protocols explain what a test can establish. Results record what happened. Decis
 
 ## SOAM: shared recurrent memory
 
+**New, December 13:** [From a 3D Scanner to a Model of the World]({{ '/blog/soam-compression-and-composition/' | relative_url }}) reflects on compositionality, useful compression, and the difference between storing a memory and recovering it from evidence. The [companion evidence note]({{ '/research/soam-compression-and-composition/' | relative_url }}) separates measured results and neuroscience from the proposed learned-component and mutual-cueing study.
+
 **New, December 2:** [Learning Object Structure Through Interaction]({{ '/blog/soam-learned-object-frames/' | relative_url }}) explains how acquired grouping can survive an activity reset and change predictions from identical current contacts. The completed reference-frame account preserves coherent ambiguity and exact explicit-memory controls. [Evidence report and reviewed constructions]({{ '/research/soam-learned-object-frames/' | relative_url }}).
 
 **New, November 30:** [Predicting Paths, Preserving Uncertainty]({{ '/blog/soam-spatial-memory-and-uncertainty/' | relative_url }}) reports a continuous-room acquisition screen. Cheap geometry passed whole-path risk and missed an ambiguity-event requirement; the structured encoder was faster with worse forecasts. No deployment winner was certified. [Evidence report and downloads]({{ '/research/soam-spatial-memory-and-uncertainty/' | relative_url }}).
