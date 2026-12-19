@@ -19,6 +19,10 @@ A mother mouse licks her pups clean before they first feed. What could a pup lea
 
 [Darren Logan and colleagues](https://www.sciencedirect.com/science/article/pii/S0960982212010068) studied newborn mice delivered by C-section so they could control that first contact. They gently stroked some pups with a clean brush. Others got a brush scented with vanillin, the familiar smell of vanilla.
 
+<figure>
+  <img src="{{ '/assets/figures/cgr-inheritance/first-brushing.jpg' | relative_url }}" width="1922" height="818" style="height: auto" alt="Illustration of two newborn mouse pups being gently brushed on the back. The brush on the left is clean. The one on the right carries the scent of vanillin.">
+</figure>
+
 The researchers then put vanillin on a mother's washed nipple and held each pup a centimeter away. In [two small groups of eight to fifteen pups each](https://ars.els-cdn.com/content/image/1-s2.0-S0960982212010068-gr2_lrg.jpg), about a quarter of the pups brushed without vanilla started suckling within two minutes. Every pup brushed with vanilla did.
 
 **It was their first meal. For the pups brushed with vanilla, it was their second encounter with the smell.**
@@ -37,15 +41,20 @@ I give two machines the same program. Each gets its own door. The job is to lear
 
 Here's what the first machine does.
 
-1. **All switches down.** The door unlocks. Down must mean unlocked.
+1. **All switches down.** The door unlocks. Whichever switch controls this door, down unlocks it.
 2. **A and B up, C and D down.** Still unlocked. The working switch must be C or D.
-3. **A, B and C up, D down.** The door locks. C controls it, and down means unlocked.
+3. **A, B and C up, D down.** The door locks. Only C moved this time, so C controls the lock.
 
 Now the first machine passes one thing to the second machine before its first lesson. **Watch C.**
 
 I wrote the program to send the letter because the electrician told me the letter stays the same. Sending the direction would be useless. The second door got its own fair coin toss.
 
 With all four switches down, will the second door unlock? Even knowing to watch C, the second machine still has only a fifty-fifty chance of guessing correctly. But one check with all four switches down tells it everything it needs. If the door unlocks, C down means unlocked. If it stays locked, C up means unlocked.
+
+<figure>
+  <img src="{{ '/assets/figures/cgr-inheritance/door-circuits.svg' | relative_url }}" width="1200" height="560" style="height: auto" loading="lazy" alt="Only switch C is wired to each lock. With all four switches down on both panels, Door 1 is unlocked and Door 2 is locked.">
+  <figcaption>The machines can’t see the wiring. In this example the two coin tosses came out differently, so putting all four switches down unlocks only the first door.</figcaption>
+</figure>
 
 **The hint didn't improve the first guess. It cut three lessons to one.**
 
