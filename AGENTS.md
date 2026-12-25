@@ -13,6 +13,77 @@ Agents working in this repository should treat the coursework as an evolving tec
 - Turn questions, review comments, debugging observations, and experiments into durable improvements to the coursework.
 - Build concepts linearly from established knowledge instead of assuming familiarity with terms that have not yet been taught.
 
+## Prerequisites for publishing research posts
+
+Apply these requirements to new research posts and substantive revisions. A clear
+essay can still omit the discovery that motivated the work. Verify scientific
+coverage and reader understanding separately. Both must pass.
+
+### Preserve the research question before editing
+
+- The author first reads the original brief, study record, implementation and
+  contrary results. Keep a short table with the project notes. For each
+  essential idea, record its source, what readers should be able to explain,
+  and where the essay teaches it. Fix the questions before drafting. Use the
+  same questions in every revision. Require the author to justify scope changes
+  against the original brief or new evidence.
+- Include the research objective, why the model is built that way, a trace from
+  observation through memory and learning to action, the pivotal anomaly or
+  negative result, the comparison that tests its cause, how later work depends
+  on it, material costs and the strongest unresolved explanation. Make relevant
+  named experiments or model variants identifiable. In a series review, check
+  the whole series against the brief even when the opening is about one case.
+- For CGR, ask how much a learner could learn, retain and correct over a
+  lifetime per bit it inherits at birth. Explain what it inherits, what
+  experience supplies, what persists and what is discarded. Count the
+  assumptions behind a short encoding and say what was actually measured.
+  For example, a reader of CGR 2 should be able to explain how fit 09's
+  untrained weights became Seed 0 and why the result leaves the causal
+  property of those weights open.
+- Keep the essential chain of reasoning in the post. A report can supply full
+  tables, derivations, methods and replication material. A link, a name or a
+  headline number alone cannot satisfy an essential item.
+
+### Two independent checks
+
+1. **Scientific coverage.** Use the source project's review process, or have a
+   reviewer with the brief and evidence compare the essay with the original
+   coverage table. Ask what an accurate synopsis of this draft would still
+   leave out. Verify each essential passage against its source, including
+   limitations. Recheck the table and changed claims after reader edits.
+2. **Reader understanding.** Render a local preview. Use a fresh reader with
+   no project context and only the URL and the research prompt below. Keep
+   the coverage table hidden from this reader. The prompt below governs
+   first and final readings of research posts. The general author and reader
+   discussion steps still apply.
+
+> Read the rendered essay in a browser as a curious newcomer willing to learn
+> technical ideas if the author teaches the prerequisites. Don't inspect files.
+> Before following links, explain in your own words the larger question, how
+> the system works through one example, what changed during learning, what
+> surprised the author, which comparison mattered and what remains uncertain.
+> Where did you need a missing step? Which details made the result believable?
+> Then use the links to resolve questions and distinguish what the essay taught
+> from what only a reference taught. Flag any claim you cannot evaluate.
+> Suggest ways to teach hard material while preserving it. Distinguish a
+> substantial gap from a preference about length, pace or order.
+
+### Revision and release
+
+Identify the exact stumbling block before editing. Teach a missing prerequisite,
+work through a case, add a diagram, or move background closer to the step that
+needs it. Cut duplication first. A preference for a shorter post is insufficient
+grounds to delete a mechanism, control, caveat or founding result. Check each
+essential passage against the original table after every substantive revision.
+
+Rebuild and ask the same reader to test the revision before discussing the
+author's reasoning. Finish with another independent reader using the research
+prompt. Compare the unaided retelling with the table and record both decisions
+in the project notes. If either check reveals a missing essential, repair it in
+the essay and repeat the affected checks. Approval requires both a faithful
+account and a reader who can explain it. Optional polish alone need not
+restart review.
+
 ## Site structure
 
 Current major areas include:
