@@ -7,6 +7,10 @@ description: Research protocols, measured results, and decisions, with downloada
 
 Protocols explain what a test can establish. Results record what happened. Decisions state what the evidence permits next.
 
+## Computational Genome Research
+
+[Which Robot Would You Keep?]({{ '/blog/cgr-which-robot-would-you-keep/' | relative_url }}) follows two copies through a test they tie and the lessons that separate them. The [Experiment 4 report and data]({{ '/research/cgr-experiment-4/' | relative_url }}) cover the full series and both studies of 240 starts.
+
 ## SOAM: shared recurrent memory
 
 **New, December 13:** [From a 3D Scanner to a Model of the World]({{ '/blog/soam-compression-and-composition/' | relative_url }}) reflects on compositionality, useful compression, and the difference between storing a memory and recovering it from evidence. The [companion evidence note]({{ '/research/soam-compression-and-composition/' | relative_url }}) separates measured results and neuroscience from the proposed learned-component and mutual-cueing study.
