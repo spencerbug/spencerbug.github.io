@@ -9,7 +9,7 @@ Protocols explain what a test can establish. Results record what happened. Decis
 
 ## Computational Genome Research
 
-[Which Robot Would You Keep?]({{ '/blog/cgr-which-robot-would-you-keep/' | relative_url }}) follows two copies through a test they tie and the lessons that separate them. The [Experiment 4 report and data]({{ '/research/cgr-experiment-4/' | relative_url }}) cover the full series and both studies of 240 starts.
+[Which Robot Would You Keep?]({{ '/blog/cgr-which-robot-would-you-keep/' | relative_url }}) asks why the untrained weights of fit 09 became Seed 0 and what a robot could learn for each bit it inherited. The [Experiment 4 report and data]({{ '/research/cgr-experiment-4/' | relative_url }}) cover the memory reader, the original fits, the controlled retrainings and both studies of 240 starts.
 
 ## SOAM: shared recurrent memory
 

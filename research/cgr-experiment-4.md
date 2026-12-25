@@ -5,9 +5,74 @@ permalink: /research/cgr-experiment-4/
 description: "Final report on Computational Genome Research Experiment 4. The two paired studies include downloadable outcomes for every start."
 ---
 
-[Which Robot Would You Keep?]({{ '/blog/cgr-which-robot-would-you-keep/' | relative_url }}) follows one pair through training. This report covers the full Experiment 4 series. The two final studies ask separate questions about choosing between beginnings and changing what one copy practices. Each used **240 fresh, deliberately difficult starts**. Each start counts once within its study. The two sets of starts are different.
+[Which Robot Would You Keep?]({{ '/blog/cgr-which-robot-would-you-keep/' | relative_url }}) follows the starting weights of fit 09 from a surprising two-lamp result to a series of three-lamp tests. This report covers the reader, the discovery of Seed 0 and the evidence about its descendants. The two final studies ask separate questions about choosing between beginnings and changing what one copy practices. Each used **240 fresh, deliberately difficult starts**. Each start counts once within its study. The two sets of starts are different.
 
 [Download the selection results (CSV)]({{ '/assets/cgr4/selection.csv' | relative_url }}) · [Download the practice results (CSV)]({{ '/assets/cgr4/practice.csv' | relative_url }})
+
+## Inside the reader
+
+The article's two opening scores are measurements of the **shared Δz version of fit 09** before and after training, evaluated on the same fresh diagnostic set. Its two-lamp state at update zero became **Seed 0**. The earlier tray study supplied the question about learning from experience. The lamp experiments used a different task and model.
+
+A two-lamp view contains 22 signs. Twelve describe the panel mark, two the lamps, four the background and four irrelevant variation. A shared encoder maps 22 inputs through 32 hidden units to a normalized 16-number code. Call the before and after codes **z** and **y**. The action stays attached as a button identity. Retrieval first uses only the views.
+
+| Part | Input | Output |
+|---|---|---|
+| State | Starting code z | 12 numbers for comparing starts |
+| Effect | z followed by y − z | 12 numbers for comparing changes |
+| Predictor | Current code, button, average record | 16 numbers for the next view |
+
+The two comparison networks each have 24 hidden units. They apply the same transformations to a request, substituting current for before and goal for after. Compare the directions of the two state vectors and the two effect vectors using cosine similarity. Multiply each similarity by six and add them. The button with the largest sum of exponentiated memory scores wins. The implementation works in logarithms. The measured leads in the lesson example are differences **before** exponentiation.
+
+The button loss rewards the correct pooled action. For a separate random probe press, the predictor uses the state scores to weight only records showing that button. It receives the current code, a button indicator and the weighted start-and-change pair. It predicts the encoder's description of the observed next view. The target is held fixed for that gradient calculation. Training adds mean squared prediction error and button cross-entropy with equal coefficients. The prediction network has 32 hidden units and drops out of action selection. This is supervised action training with a JEPA-style prediction objective. These comparisons do not isolate the contribution of prediction training.
+
+## The one run that worked
+
+[Download all 48 original fits (CSV)]({{ '/assets/cgr4/discovery.csv' | relative_url }}). In 4D, each of 12 paired training histories supplied four models. **Tied** means sharing an encoder across stored views and current requests. **Untied** uses separate encoders initialized identically. **Delta** means giving the effect comparison and predictor the start and change. **End** gives them the start and end. Each model received 768 batches of 64 jobs.
+
+For two lamps the four criteria were correct unique top memory at least 90%, correct button at least 95%, at least 80% fully correct question families and at least a 25 percentage point gain in top memory accuracy from initialization. The CSV columns are `top`, `button`, `whole` and `gain` in fractions. A complete family required 32 correct actions across four requests, four pairs of wirings and two orders. A run's `passed` flag reports all four thresholds together.
+
+Only paired history 09 cleared those thresholds, in both Δz versions. The two passing models share a training history. Each completed 255 of 256 held families. Across histories, sharing with explicit Δz improved held retrieval by 17.07 percentage points (approximate paired 95% interval +13.26 to +20.87) and moved button accuracy by +0.004 points (−0.041 to +0.049). Giving a shared reader Δz instead of endpoints moved retrieval by +3.95 points (−5.27 to +13.16). The study did not establish a general advantage of explicit subtraction.
+
+## Weights or lessons
+
+[Download all 96 controlled retrainings (CSV)]({{ '/assets/cgr4/reruns.csv' | relative_url }}). Experiment 4E selected the shared Δz start **after observing 4D**. Each of 12 independent blocks paired eight conditions, with the same fresh initial values, lessons and tests wherever called for. Variants that split lessons used a boundary after 32 updates. Every fit started at update zero. The original replay was a separate check and is excluded from these 96.
+
+| Arm | What came from 09 | Passes out of 12 |
+|---|---|---:|
+| B | Nothing | 1 |
+| I | All initial weights | 12 |
+| D | Lessons only | 1 |
+| P | All initial weights and first 32 batches | 12 |
+| T | All initial weights and last 736 batches | 12 |
+| C | Initial encoder only | 2 |
+| H | Initial comparisons and predictor only | 0 |
+| E | All initial weights, with endpoints replacing the change | 0 |
+
+The four two-lamp criteria above apply to each fit. Reusing the initial weights on fresh data improved mean action accuracy over fresh starts by 45.85 percentage points (approximate paired 95% interval +36.67 to +55.02). The Wilson 95% interval for 12 passes in 12 is about 76% to 100%, conditional on the selected initialization and training procedure. No estimate here describes the prevalence of good starting weights across other architectures.
+
+To test the use of memory, we changed the outcomes of the two demonstrations on one panel, effectively swapping the wiring there. Arm I answered all 3,072 families correctly under both versions of the evidence (12 fits × 256 families). The column `whole_both` reports this fraction within each fit. When both sets of records appeared together in conflicting orders, accuracy on the changed panel fell to 50% (`conflict`). The reader receives no timestamps.
+
+The endpoint control used the same numerical arrays on different inputs. For example, if one unit computes a weighted start plus a weighted difference, **A z + B (y − z)**, the same computation can be written **(A − B) z + B y**. That conversion would change the first block of weights. Arm E left it unchanged. Neither the initial computation nor the subsequent training trajectory is guaranteed to match. The result leaves open *why* these particular numbers worked.
+
+## Reading a signal and using it
+
+[Download checkpoint measurements (CSV)]({{ '/assets/cgr4/replay.csv' | relative_url }}). The original shared Δz run reproduced all five archived weight checkpoints and all 768 loss and gradient records. We then tested it at 15 training steps on a fresh set of 256 families. That explains why the final 100% accuracy and complete families in this replay differ from the original test. The other eleven starts have five snapshots each on the same diagnostic set. These are repeated measures of existing fits.
+
+The `action` and `family` columns measure the robot. The `panel` and `lamp` columns ask separately whether the top memory matched the requested panel and whether it showed the right lamp changing. Among the eleven other shared Δz fits, all eleven went from below 85% on panel matching at step zero to above 97% at step 768. Each finished within 0.3 percentage points of chance (50%) on lamp matching.
+
+For each snapshot we separately trained external classifiers on 4,096 labeled transitions and tested them on 4,096 new questions. The classifiers used individual features and their pairwise products. The `probe_delta` column decodes the changed lamp from Δz. The `probe_metric` column decodes it from the 12-number effect representation. None of these classifiers taught the robot.
+
+At initialization, 10 of 11 other starts also exceeded 90% decoding from Δz. At the end, the other eleven averaged 78.58% from Δz and 49.81% from the effect representation. Fit 09 scored 98.80% and 100% respectively. These readouts see different features and have different capacities. A weak readout cannot prove information was destroyed. A strong readout cannot prove the robot used it.
+
+**Was there a shortcut?** An exploratory test gave the trained original a goal with neither lamp changing. Every press changes a lamp, so no answer could be right. Across 12 test sets of 256 families with repeated orders and wirings, this one model always chose to change lamp two. Detecting a change to lamp one and otherwise defaulting to lamp two would fit these results. Behavior on invalid requests cannot establish the rule used on ordinary requests. A third lamp makes this particular rule insufficient. Even success on three could still involve elimination.
+
+## The inheritance budget
+
+Seed 0 comprises 18 arrays with 5,256 single-precision values, including the training predictor. Stored directly, that is 21,024 bytes or 168,192 bits. In the recorded CPU environment, random seed 497109 with the original initialization procedure reproduced the arrays exactly. The constructor, parameter order, generator and compatible software are part of that description unless shared in advance. Search for a candidate also costs computation.
+
+The third-lamp child retained the original arrays and added a 32-value input column for the new lamp and a 32-value column for the probe button. Both additions are inactive on two-lamp data. Replaying two-lamp learning with this interface matched the parent on the original run and the twelve fresh arm I histories. This is a software compatibility check. The three-lamp studies test what this descendant could learn. They do not independently rediscover the initialization.
+
+A future test of learning per inherited bit would need a specified family of tasks, a common decoder or a charge for it, alternative description lengths, comparable experience and compute, and measures of acquisition, retention and selective correction. This series establishes no minimum description length or intelligence score.
 
 ## The tied score
 
@@ -27,7 +92,7 @@ For each of 512 quiz panels, compare the top memories for two requests, one for 
 
 A simulated job supplies two distinctly marked panels. On each panel the buttons are assigned to lamps in a fresh random order. Each press toggles one lamp. The robot gets one isolated demonstration per button per panel, presented in shuffled order. It sees the current and desired views. It has to pick a single button.
 
-The robot inherited the untrained weights of one unusually successful earlier run, with 64 new weights for a third lamp and button. Its two-lamp training came before we copied it into A and B.
+The robot inherited the [Seed 0 child](#the-inheritance-budget), with 64 new weights for a third lamp and button. Its two-lamp training came before we copied it into A and B.
 
 The robot learns two comparisons. One asks how well each remembered starting view matches the current view. The other compares the desired change with the remembered change, taking account of where each began. The changes are differences between numerical descriptions of views made by the same neural network. Add the two scores, exponentiate each sum and add the resulting votes for each button. The button with the largest total wins. A single top memory need not determine the action.
 
@@ -82,10 +147,10 @@ In [practice.csv]({{ '/assets/cgr4/practice.csv' | relative_url }}), the single 
 
 - **4 and 4B.** In the original prediction task the robot chose correctly 33.37% of the time after six presses with informative prior practice, close to one-in-three guessing. Training directly on recall worked on familiar pictures. Only 36.72% of question families were fully correct on pictures withheld from reader training.
 - **4C and 4D.** The proposed multistep study stopped at design and simulator checks. We focused on one press. Across 12 paired training runs, sharing an encoder for memories and goals with explicit change information helped retrieve the right record by 17.07 percentage points. Button accuracy moved by less than 0.01 point.
-- **4E.** One exceptional run led to a choice of starting weights. Reusing those untrained weights with fresh lessons worked in 12 of 12 runs. Reusing its lessons with fresh weights worked in one of 12. This tests a selected example. We have no general rule for constructing good starting weights.
+- **4E.** [Fit 09](#weights-or-lessons) led to a choice of starting weights. Reusing those untrained weights with fresh lessons worked in 12 of 12 runs. Reusing its lessons with fresh weights worked in one of 12. This tests a selected example. We have no general rule for constructing good starting weights.
 - **4F and 4G.** With a small expansion for a third lamp, ten of twelve runs learned three after two, and all twelve kept two. In a fresh test, 57 of 60 passed both after resetting the optimizer, the bookkeeping used to update weights. Carrying that bookkeeping over gave 55. Starting directly on three gave eight three-lamp passes in 60 with the same three-lamp exposure and fewer total lessons.
 - **4H and 4I.** Of 96 two-lamp models tried four times on three lamps, ten produced both successes and failures. An exploratory check of the 37 failing copies found perfect accuracy on lamp one. Lamps two and three retrieved the same top memory 98.55% of the time on average. That pattern motivated the later diagnostic. Among 40 fresh low scorers, changing just the first 32 rounds rescued seven under both later lesson sequences tried. Seven showed a rescue was possible. It would have taken nine to support a rate above 10%, so its frequency remained uncertain. The memory choice was exploratory here.
-- **4J.** The first prospective test picked all eight winners in 72 starts. The equal-budget lower bound fell just below zero. We kept that inconclusive decision and tested the same rule again on the 240 new starts in 4K.
+- **4J.** The first prospective test picked all eight winners in 72 starts. At an equal budget of 800 rounds, the gain was 5.56 percentage points. Its one-sided 95% lower bound was −0.0358 points. The rule required a bound above zero. We kept that inconclusive decision and tested the same rule again on the 240 new starts in 4K.
 
 Two interrupted versions are part of the record. In 4E an exact replay succeeded, then a control check stopped the study. The revised study changed the control before running the planned 96 fits. In 4H an incorrect timer setting stopped the original version before any of the 96 starts. All 96 finished in the corrected version.
 
